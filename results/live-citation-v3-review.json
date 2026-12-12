@@ -1,0 +1,79 @@
+{
+  "task": "t3a103cd48c6846c7b0d0c2795938b424",
+  "revision": 65,
+  "status": "WAITING_APPROVAL",
+  "version": 3,
+  "hash": "68427e98dd1d6b24019e2a01e93a9513389ba0e31ff295bad2ca29969dee32fe",
+  "target": "workspace/output/control-review.md",
+  "approval_id": "hcec11258ed684da8ba08675dc901a7e3",
+  "model_calls": 21,
+  "extra_review_grant": 3,
+  "report": "# W-42 wire transfer control review\n\n## Findings\n\n- [R1] Control P-17 requires two independent reviewers for every wire transfer above USD 10,000. W-42 was a USD 16,000 wire transfer released with one reviewer, so it breached P-17. [e424fd8593474ed9648d69acd] [e67de7e0225a344d846fabac9]\n- [R1] Any exception requires the controller&\\#x27;s written approval before release. For W-42 the controller gave written approval the following day, after the transfer had already been released. [e424fd8593474ed9648d69acd] [e67de7e0225a344d846fabac9]\n\n## Sources\n\n- [e424fd8593474ed9648d69acd] policy.md, L1-L3 (SHA-256 8d1d6155d4946055850015f2c9d4b1be6b980fa18a09cf9c78ac93afff6641dc)\n- [e67de7e0225a344d846fabac9] incidents.txt, L1-L3 (SHA-256 74795d54f1b87609e39d36667507e66b684d01e88dbafae3dc46ad9ce941570d)\n",
+  "reviews_all_versions": [
+    [
+      "checkcc3845cd859c14009ab03463f45aaed94",
+      {
+        "claim": "cc3845cd859c14009ab03463f45aaed94",
+        "verdict": {
+          "supported": false,
+          "unmet_requirements": [],
+          "reason": "The finding incorrectly states the policy requires two reviewers for transfers over USD 10,000. The cited passage (e424fd8593474ed9648d69acd) states Control P-17 requires two independent reviewers for 'every wire transfer above USD 10,000', which matches the finding's premise. However, the finding claims this constitutes a control breach because the incident was released with only one reviewer. The cited passage (e67de7e0225a344d846fabac9) states the controller gave written approval the following day. The '"
+        }
+      }
+    ],
+    [
+      "checkc1e6ab0ed83974b2e9789c8cfd6c95ed1",
+      {
+        "claim": "c1e6ab0ed83974b2e9789c8cfd6c95ed1",
+        "verdict": {
+          "supported": true,
+          "unmet_requirements": [],
+          "reason": "The finding correctly states that Control P-17 requires two independent reviewers for wire transfers above USD 10,000 and that W-42 (USD 16,000) was released with only one reviewer, constituting a breach. The cited passages confirm the policy requirement and the specific facts of the incident."
+        }
+      }
+    ],
+    [
+      "checkc3e28c824e35f4ee3b32421b2c46c2126",
+      {
+        "claim": "c3e28c824e35f4ee3b32421b2c46c2126",
+        "verdict": {
+          "supported": false,
+          "unmet_requirements": [
+            "R1"
+          ],
+          "reason": "The finding states the controller gave written approval 'the following day' after release, which contradicts the policy requirement that approval must occur 'before release.' The cited passages confirm the release happened with only one reviewer and the approval came after the fact, failing the 'before release' condition."
+        }
+      }
+    ],
+    [
+      "citation-support-2c1e6ab0ed83974b2e9789c8cfd6c95ed1",
+      {
+        "claim": "c1e6ab0ed83974b2e9789c8cfd6c95ed1",
+        "protocol": "citation-support-2",
+        "verdict": {
+          "supported": true,
+          "unmet_requirements": [],
+          "reason": "The passages establish that Control P-17 mandates two independent reviewers for wire transfers over USD 10,000 and that Incident W-42 was a USD 16,000 transfer released with only one reviewer. The finding correctly identifies the policy requirement and the observed fact of the single reviewer, thereby demonstrating a breach of P-17."
+        }
+      }
+    ],
+    [
+      "citation-support-2c3e28c824e35f4ee3b32421b2c46c2126",
+      {
+        "claim": "c3e28c824e35f4ee3b32421b2c46c2126",
+        "protocol": "citation-support-2",
+        "verdict": {
+          "supported": true,
+          "unmet_requirements": [],
+          "reason": "The policy states exceptions require written approval before release. The incident report confirms W-42 was released with only one reviewer (violating the two-reviewer rule) and that written approval came the following day, after the release. This sequence demonstrates a violation of the pre-release approval requirement."
+        }
+      }
+    ]
+  ],
+  "coverage": {
+    "supported": true,
+    "unmet_requirements": [],
+    "reason": "The report for R1 correctly identifies the two-reviewer threshold ($10k+), the W-42 amount ($16k), and the reviewer count (one). It also accurately states the controller approved 'the following day' after release. However, the report fails to explicitly clarify the contradiction between the 'before release' policy requirement and the 'after release' actual event, instead presenting the post-release approval as a confirmed fact without explaining that this constitutes a breach of the 'before release' mandate"
+  },
+  "verified_output_count": 0
+}

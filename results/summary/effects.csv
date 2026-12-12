@@ -1,0 +1,3 @@
+variant,crashes,successful_reconciliations,file_identity_changed,unexpected_receipt_count,median_resume_to_return_ms
+C,3,3,0,0,432.78
+D,3,3,0,0,413.2

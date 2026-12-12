@@ -1,0 +1,15 @@
+cohort,case,seed,variant,outcome,status,resume_from,prefix_completed_labels,preserved_steps,invalidated_steps,resume_completed_labels,step_labels_completed_in_both,resume_read_events,resume_repeated_read_keys,resume_proposed_tools,resume_decisions,resume_usage_records,resume_prompt,resume_output,cumulative_recorded_prompt,cumulative_recorded_output,cumulative_usage_complete,resume_to_return_ms,wall_ms,receipts,verified_artifact,prefix_evidence_in_final_citations,stale_output_citations
+main,PB15,7,C,PASS,COMPLETED,framework_full_restart,1,,,1,1,1,1,3,7,7,6341,311,9613,450,True,12731.09,19554.04,1,True,0,0
+main,PB15,7,D,PASS,COMPLETED,domain,1,0,1,1,0,1,1,3,7,7,6478,307,9771,446,True,13547.34,20427.4,1,True,0,0
+main,PB16,7,C,PASS,COMPLETED,framework_full_restart,1,,,1,1,1,0,3,7,7,6671,355,9954,487,True,14078.96,20780.83,1,True,0,0
+main,PB16,7,D,FAIL,PAUSED,domain,0,0,0,0,0,0,0,0,3,0,,,3320,151,False,6157.34,12919.42,0,False,,
+main,PB17,7,C,FAIL,PAUSED,framework_full_restart,1,,,0,0,0,0,3,4,4,4049,113,7287,245,True,6638.68,12805.94,0,False,,
+main,PB17,7,D,PASS,BLOCKED,domain,1,0,1,0,0,0,0,0,0,0,0,0,3247,132,True,394.25,6567.33,0,False,,
+paired-seeds,PB15,19,C,PASS,COMPLETED,framework_full_restart,1,,,1,1,1,1,3,7,7,6351,311,9626,450,True,13481.74,20524.91,1,True,0,0
+paired-seeds,PB15,43,C,PASS,COMPLETED,framework_full_restart,1,,,1,1,1,1,3,7,7,6335,311,9604,450,True,13353.23,20503.49,1,True,0,0
+paired-seeds,PB15,19,D,PASS,COMPLETED,domain,1,0,1,1,0,1,1,3,7,7,6429,307,9695,446,True,13318.94,20415.52,1,True,0,0
+paired-seeds,PB15,43,D,PASS,COMPLETED,domain,1,0,1,1,0,1,1,3,7,7,6440,307,9712,446,True,13293.52,20388.62,1,True,0,0
+ablations,PB15,7,D-full,PASS,COMPLETED,domain,1,0,1,1,0,1,1,3,7,7,6414,319,9674,458,True,14333.85,21349.41,1,True,0,0
+ablations,PB15,7,D-history,PASS,COMPLETED,domain,1,0,1,1,0,1,1,3,7,7,6777,307,10168,446,True,13789.36,21127.74,1,True,0,0
+ablations,PB16,7,D-full,PASS,COMPLETED,domain,1,0,1,1,0,1,0,3,7,7,6739,340,10019,472,True,14583.66,21430.33,1,True,0,0
+ablations,PB16,7,D-history,FAIL,PAUSED,domain,1,1,0,1,0,1,0,3,7,7,8191,480,11584,612,True,18381.56,25106.16,0,False,,

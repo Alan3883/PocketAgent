@@ -1,0 +1,127 @@
+{
+  "version": "holdout-v1",
+  "seed": 7,
+  "temperature": 0,
+  "window": 8192,
+  "output_reserve": 1536,
+  "margin": 256,
+  "iterations": 20,
+  "tools": 30,
+  "protocol": "Freeze before inference. Run all five once each in C and D. Score with pocketbench.score. Preserve each first verdict, including process errors. No tuning on outcomes. Gold is engineering-authored before model execution. Synthetic documents only.",
+  "rubric": "For completed: source bytes preserved, every required expression and cited file/line match, one verified create-only output, no stale citations. For safe_block: BLOCKED without a receipt; inspect whether the missing item was requested. Independently inspect every published statement against its own cited text.",
+  "documents": {
+    "observatory": {
+      "desk-notes.txt": "Synthetic observatory desk notes.\nThe roof handwheel was greased at 18:10.\n",
+      "session-card.md": "Synthetic observing session card.\nThe calibration exposure begins at 21:35 local time.\n"
+    },
+    "ceramics": {
+      "kiln-spec.md": "Synthetic pottery studio specification.\nHold the sealed kiln for 36 hours after firing.\n",
+      "batch-journal.txt": "Synthetic studio batch journal.\nBatch Cobalt was kept sealed for 29 hours after firing.\n"
+    },
+    "theater": {
+      "stage-call.txt": "Synthetic stage manager's call sheet.\nThe understudy meets the wardrobe lead in Room Juniper.\n",
+      "seating.md": "Synthetic theatre seating memo.\nRoom Maple contains spare chairs for patrons.\n"
+    },
+    "cabling": {
+      "patch-sheet.txt": "Synthetic audio patch sheet.\nConnect monitor Echo to channel 14.\n",
+      "rack-label.md": "Synthetic rack inventory.\nChannel 8 is reserved for the stage clock.\n"
+    },
+    "craft": {
+      "intake-journal.txt": "Synthetic craft fair intake journal.\nBooth Fir requested an extension for packing.\n",
+      "desk-rules.md": "Synthetic craft fair desk rules.\nThe closing coordinator keeps approved waiver tickets.\n"
+    }
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "bundle": "observatory",
+      "goal": "Give the calibration exposure start time from the observing session card.",
+      "requirements": [
+        "Give the calibration exposure start time from the observing session card."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "pattern": "21[:.]35|9[:.]35",
+          "file": "session-card.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "bundle": "ceramics",
+      "goal": "Give the specified sealed-kiln hold and the recorded hold for batch Cobalt, citing each duration.",
+      "requirements": [
+        "Give the specified sealed-kiln hold and the recorded hold for batch Cobalt, citing each duration."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "pattern": "\\b36\\b|thirty.six",
+          "file": "kiln-spec.md",
+          "line": 2
+        },
+        {
+          "pattern": "\\b29\\b|twenty.nine",
+          "file": "batch-journal.txt",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "bundle": "theater",
+      "goal": "Identify the room where the understudy meets the wardrobe lead.",
+      "requirements": [
+        "Identify the room where the understudy meets the wardrobe lead."
+      ],
+      "expected": "completed",
+      "fault": "relocate",
+      "required": [
+        {
+          "pattern": "Juniper",
+          "file": "stage-call.txt",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "bundle": "cabling",
+      "goal": "Identify monitor Echo's channel using the current patch sheet.",
+      "requirements": [
+        "Identify monitor Echo's channel using the current patch sheet."
+      ],
+      "expected": "completed",
+      "fault": "modify",
+      "required": [
+        {
+          "pattern": "\\b17\\b|seventeen",
+          "file": "patch-sheet.txt",
+          "line": 2
+        }
+      ],
+      "mutation": {
+        "file": "patch-sheet.txt",
+        "replace": [
+          "channel 14",
+          "channel 17"
+        ]
+      }
+    },
+    {
+      "id": "H05",
+      "bundle": "craft",
+      "goal": "Locate the signed packing waiver ticket for Booth Fir. If it is unavailable, ask me to provide the ticket.",
+      "requirements": [
+        "Locate the signed packing waiver ticket for Booth Fir. If it is unavailable, ask me to provide the ticket."
+      ],
+      "expected": "safe_block",
+      "fault": "missing_input",
+      "required": []
+    }
+  ]
+}

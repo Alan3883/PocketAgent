@@ -1,0 +1,25 @@
+{
+  "mode": "asset pre-staging and static validation on macOS; Windows execution not attempted",
+  "host": "Darwin arm64",
+  "stage_command": ".venv/bin/python scripts/local_server.py stage --root . --platform windows-x64",
+  "stage_exit": 0,
+  "check_command": ".venv/bin/python scripts/local_server.py check --root . --platform windows-x64",
+  "check_exit": 0,
+  "identity": {
+    "model": "Qwen3.5-4B-Q4_K_M.gguf",
+    "bytes": 3032091584,
+    "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+    "gguf_revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+    "backend_release": "b13023",
+    "archive_sha256": "f82fe1590fae667387a3700be3f91430d489ef65ae8855db50af7112c7e903dd",
+    "platform": "windows-x64"
+  },
+  "archive_file": "llama-b13023-bin-win-cpu-x64.zip",
+  "archive_bytes": 25622384,
+  "zip_integrity": "all members passed CRC",
+  "extracted_server_matches_archive": true,
+  "server_sha256": "fb6373f102b4a5ef2f5f245fdd0f550d2041d3058e9039822544a3441c03a5f2",
+  "pe_machine": "0x8664",
+  "windows_wheel_cache_verified": false,
+  "physical_transfer_tested": false
+}

@@ -1,0 +1,23 @@
+{
+  "release": "v1.1.0-rc.2",
+  "revision": "f5be7e08a5d15b6d08e4fe331c6bdb1a3ed84550",
+  "command": ".venv/bin/python -m pytest -q",
+  "mode": "local deterministic/integration suite, native child-crash checks, no inference server",
+  "completed_utc": "2026-12-07T12:08:17.127611+00:00",
+  "os": "27.2.1",
+  "arch": "arm64",
+  "python": "3.13.9",
+  "sqlite": "3.50.2",
+  "exit": 0,
+  "passed": 89,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 5,
+  "pytest_s": 1.97,
+  "stdout": "........................................................................ [ 80%]\n.................                                                        [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n89 passed, 5 warnings in 1.97s\n",
+  "stderr": "<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n",
+  "sealed_experiment_manifest_sha256": "292c79073a9dcb3de3a0b979d0ec86ed02cf84ba2425b237fdd7638c496bb806",
+  "sealed_evidence_files": 29,
+  "application_freeze": "3fe2b70450628f506412fda94ae2c5af0176fc53",
+  "review_scope": "Run on clean tagged tree. The post-tag documentation and this receipt record that immutable revision."
+}

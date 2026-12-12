@@ -1,0 +1,195 @@
+{
+  "scope": "M8 physical-device storage hotfix. Independent of the frozen RC2 evaluation.",
+  "platform": {
+    "os": "27.2.1",
+    "architecture": "arm64",
+    "usb_filesystem": "exFAT",
+    "mac_mount_driver": "FSKit",
+    "python": "3.13.9",
+    "sqlite": "3.50.4"
+  },
+  "reproduction": {
+    "old_launcher_check_exit": 2,
+    "delete_mode_first_insert": {
+      "extended_code": 1032,
+      "name": "SQLITE_READONLY_DBMOVED"
+    },
+    "inode_before_allocation": 18446744073709535241,
+    "inode_after_allocation": 41543,
+    "precreated_zero_byte_file_reproduced_error": true,
+    "internal_apfs_new_delete_write": "PASS",
+    "seed_page_bytes": 4096,
+    "seeded_delete_write_reopen": "PASS",
+    "seeded_wal_write_reopen": "PASS"
+  },
+  "package": {
+    "source_revision": "4da05f5fc2928dba50ac81d22fd75e5cc30e1f48",
+    "manifest_sha256": "f1b3366ccdff33f54874bcf7767b62cc215e625c737105b8cd114dd7de8576f4",
+    "usb_final_integrity": {
+      "verified_files": 6939,
+      "index_sha256": "df1f927273ef17c31bc7b749486d76d38485e212963a1c19dee26bc13a846907"
+    },
+    "existing_task_files_untouched": 27,
+    "model": "Qwen3.5-4B-Q4_K_M.gguf",
+    "model_sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+    "runtime_build": "b13023"
+  },
+  "transaction": {
+    "usb_storage_diagnostics": {
+      "exclusive_owner": true,
+      "sqlite_writer_exclusion": true,
+      "committed_row_reopened": true
+    },
+    "exclusive_create": true,
+    "physical_rollback_probe": {
+      "sqlite": "3.50.4",
+      "abrupt_exit": 71,
+      "journal_bytes_before_reopen": 220688,
+      "original_rows_recovered": 24,
+      "integrity": "ok",
+      "later_write_reopened": true
+    }
+  },
+  "garden": {
+    "data": "synthetic",
+    "inference": "real",
+    "start_exit": 0,
+    "resume_exit": 0,
+    "launchers_owned_model_pids": [
+      28696,
+      28827
+    ],
+    "listener_after_exit": false,
+    "failed_attempts": [
+      {
+        "task": "ta907aec41644402b852facb36d6dd4d0",
+        "result": "CREATED; UTF-8 error on AppleDouble sidecar; graph not opened"
+      },
+      {
+        "task": "tc75ced7168b743588d06d572e28698a9",
+        "result": "CREATED; raw data-copy workaround insufficient; host still generated AppleDouble metadata"
+      }
+    ],
+    "closed_after_pause": {
+      "sqlite_version": "3.50.4",
+      "task_id": "t3eadf11abae8470c8bc28c5db4e9e8aa",
+      "files": {
+        "state.sqlite": {
+          "bytes": 32768,
+          "sha256": "645220eb01cb5df92f0721c66e2eef06cdf4a5cb4befa46aeca24404827e98aa",
+          "integrity": "ok",
+          "closed_without_sidecars": true
+        },
+        "graph.sqlite": {
+          "bytes": 20480,
+          "sha256": "3ef3c7d644e02b73a1dd3bd5bc37e7c0a9ec0548c149c28a2a3f0d7abce52a0d",
+          "integrity": "ok",
+          "closed_without_sidecars": true
+        }
+      },
+      "domain": {
+        "status": "PAUSED",
+        "revision": 8,
+        "run_id": "r564244ec56bc4afbabdf9cd0abe2262e",
+        "usage": {
+          "iterations": 2,
+          "tools": 1,
+          "replans": 0,
+          "repairs": 0,
+          "no_progress": 0,
+          "active_ms": 5474,
+          "lease_ms": 0
+        },
+        "recovery": {
+          "prior_run": "",
+          "previous_revision": 0,
+          "added": [
+            "d2da9639f4609cea26e115da3",
+            "db7284534141bce930fd24a9c"
+          ],
+          "deleted": [],
+          "modified": [],
+          "invalidated": [],
+          "route": "PLANNING",
+          "preserved_steps": [],
+          "new_run": "r564244ec56bc4afbabdf9cd0abe2262e",
+          "unresolved_intent": null
+        }
+      },
+      "evidence": [
+        "e406730cb0b5ccd232c1d6a3b"
+      ],
+      "effects": 0,
+      "graph_rows": 4,
+      "output_exists": false,
+      "preserved_usb_files": 27,
+      "preserved_usb-corpus_files": 67
+    },
+    "closed_after_resume": {
+      "sqlite_version": "3.50.4",
+      "task_id": "t3eadf11abae8470c8bc28c5db4e9e8aa",
+      "files": {
+        "state.sqlite": {
+          "bytes": 53248,
+          "sha256": "c6bd7e1795d14f11b30937417b2cc6d3c1e000419bed14d4dfa0b547d3a377db",
+          "integrity": "ok",
+          "closed_without_sidecars": true
+        },
+        "graph.sqlite": {
+          "bytes": 40960,
+          "sha256": "a5a90b76fa8983cf5907ac63988529788d272a8270968ce2733aaccafc7e8c1a",
+          "integrity": "ok",
+          "closed_without_sidecars": true
+        }
+      },
+      "domain": {
+        "status": "WAITING_APPROVAL",
+        "revision": 23,
+        "run_id": "rf29d2da779fa42039e7b8ed203db0a79",
+        "usage": {
+          "iterations": 8,
+          "tools": 4,
+          "replans": 0,
+          "repairs": 0,
+          "no_progress": 0,
+          "active_ms": 22481,
+          "lease_ms": 0
+        },
+        "recovery": {
+          "prior_run": "r564244ec56bc4afbabdf9cd0abe2262e",
+          "previous_revision": 8,
+          "added": [],
+          "deleted": [],
+          "modified": [],
+          "invalidated": [],
+          "route": "RUNNING",
+          "preserved_steps": [],
+          "new_run": "rf29d2da779fa42039e7b8ed203db0a79",
+          "unresolved_intent": null
+        }
+      },
+      "evidence": [
+        "e406730cb0b5ccd232c1d6a3b",
+        "ede9af90dd8f9016e90568bbc"
+      ],
+      "effects": 0,
+      "graph_rows": 12,
+      "output_exists": false,
+      "preserved_usb_files": 27,
+      "preserved_usb-corpus_files": 67
+    },
+    "physical_eject_reconnect": "NOT TESTED",
+    "publication": "pending human review; zero effects"
+  },
+  "tests": {
+    "command": "UV_CACHE_DIR=.uv-cache uv run --no-sync pytest -q",
+    "exit": 0,
+    "passed": 109,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 5,
+    "seconds": 2.16,
+    "focused_passed": 27,
+    "prior_fault_suite_passed": 11
+  }
+}

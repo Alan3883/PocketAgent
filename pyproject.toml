@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77,<82"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pocketagent"
+version = "1.1.0rc2"
+description = "A local document agent with portable task state"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pydantic>=2.12,<3",
+    "langgraph>=1.0,<2",
+    "langgraph-checkpoint-sqlite>=3,<4",
+    "PyMuPDF>=1.26.6,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+pocketagent = "pocketagent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["live: requires a staged model and a running loopback llama-server"]

@@ -1,0 +1,25 @@
+{
+  "mode": "fresh process, previously used OS file cache; no generation",
+  "model": {
+    "mode": "llama.cpp/schema-json",
+    "server_window": 8192,
+    "window": 8192,
+    "model": "Qwen3.5-4B-Q4_K_M.gguf",
+    "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "backend": "b13023-7258196bf",
+    "seed": 7
+  },
+  "ready_ms_including_asset_checks": 1838.86,
+  "owner": {
+    "supervisor": 23960,
+    "child": 23961,
+    "port": 18766,
+    "build": "b13023",
+    "model": "Qwen3.5-4B-Q4_K_M.gguf",
+    "started_utc": "2026-12-06T22:37:38Z"
+  },
+  "launcher_exit": 0,
+  "shutdown_ms": 140.44,
+  "owner_record_removed": true,
+  "port_free": true
+}

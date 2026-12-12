@@ -1,0 +1,42 @@
+comparison,case,seed,control_variant,control_pass,control_tokens,control_output,control_resume_ms,control_decision_events,control_usage_records,control_proposed_tool_events,control_physical_read_repeats,control_duplicate_read_guard_hits,control_resume_read_events,control_resume_repeat_keys,control_resume_decision_events,control_resume_usage_records,control_resume_recorded_prompt,control_resume_recorded_output,control_all_decisions_accounted,control_invalidated_steps,control_preserved_steps_on_recovery,control_read_document_events,control_search_events,control_list_events,other_variant,other_pass,other_tokens,other_output,other_resume_ms,other_decision_events,other_usage_records,other_proposed_tool_events,other_physical_read_repeats,other_duplicate_read_guard_hits,other_resume_read_events,other_resume_repeat_keys,other_resume_decision_events,other_resume_usage_records,other_resume_recorded_prompt,other_resume_recorded_output,other_all_decisions_accounted,other_invalidated_steps,other_preserved_steps_on_recovery,other_read_document_events,other_search_events,other_list_events
+main,PB01,7,C,True,6291,347,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6272,336,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+main,PB02,7,C,True,6305,351,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6318,315,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+main,PB03,7,C,True,6203,293,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6212,293,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+main,PB04,7,C,False,4194,119,,4,4,3,0,0,0,0,0,0,0,0,True,,,3,0,0,D,False,4178,119,,4,4,3,0,0,0,0,0,0,0,0,True,,,3,0,0
+main,PB05,7,C,True,8569,467,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D,True,8569,462,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+main,PB06,7,C,False,7088,413,,7,7,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D,False,7100,413,,7,7,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+main,PB07,7,C,True,8402,427,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D,True,8381,436,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+main,PB08,7,C,True,9598,500,,9,9,5,0,0,0,0,0,0,0,0,True,,,3,0,0,D,True,9615,499,,9,9,5,0,0,0,0,0,0,0,0,True,,,3,0,0
+main,PB09,7,C,True,6351,389,10299.31,7,7,3,0,0,0,0,5,5,4463,290,True,,,1,0,0,D,True,6275,379,10484.94,7,7,3,0,0,0,0,5,5,4406,289,True,0,0,1,0,0
+main,PB10,7,C,True,6293,321,9331.39,7,7,3,0,0,0,0,5,5,4412,227,True,,,1,0,0,D,True,6289,324,9548.06,7,7,3,0,0,0,0,5,5,4410,231,True,0,0,1,0,0
+main,PB11,7,C,True,6217,304,410.04,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6215,303,402.08,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+main,PB12,7,C,True,6345,340,9717.47,7,7,3,0,0,0,0,5,5,4457,242,True,,,1,0,0,D,True,6343,338,9737.37,7,7,3,0,0,0,0,5,5,4455,240,True,0,0,1,0,0
+main,PB13,7,C,True,6253,334,9707.06,7,7,3,0,0,0,0,5,5,4370,244,True,,,1,0,0,D,True,6275,327,9357.45,7,7,3,0,0,0,0,5,5,4384,237,True,0,0,1,0,0
+main,PB15,7,C,True,9613,450,12731.09,10,10,5,1,0,1,1,7,7,6341,311,True,,,2,0,0,D,True,9771,446,13547.34,10,10,5,1,0,1,1,7,7,6478,307,True,1,0,2,0,0
+main,PB16,7,C,True,9954,487,14078.96,10,10,5,0,0,1,0,7,7,6671,355,True,,,2,0,0,D,False,3320,151,6157.34,6,3,2,0,0,0,0,3,0,,,False,0,0,2,0,0
+main,PB17,7,C,False,7287,245,6638.68,7,7,5,0,0,0,0,4,4,4049,113,True,,,4,0,0,D,True,3247,132,394.25,3,3,2,0,0,0,0,0,0,0,0,True,1,0,1,0,0
+main,PB18,7,C,False,6485,430,,7,7,3,0,0,0,0,0,0,0,0,True,,,0,1,0,D,False,6504,419,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+main,PB19,7,C,False,4228,118,,4,4,3,0,0,0,0,0,0,0,0,True,,,3,0,0,D,False,4219,118,,4,4,3,0,0,0,0,0,0,0,0,True,,,3,0,0
+main,PB20,7,C,True,6239,336,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6222,292,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+paired-seeds,PB11,19,C,True,6227,303,430.95,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6221,310,430.42,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+paired-seeds,PB11,43,C,True,6201,305,429.88,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6217,309,427.25,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+paired-seeds,PB15,19,C,True,9626,450,13481.74,10,10,5,1,0,1,1,7,7,6351,311,True,,,2,0,0,D,True,9695,446,13318.94,10,10,5,1,0,1,1,7,7,6429,307,True,1,0,2,0,0
+paired-seeds,PB15,43,C,True,9604,450,13353.23,10,10,5,1,0,1,1,7,7,6335,311,True,,,2,0,0,D,True,9712,446,13293.52,10,10,5,1,0,1,1,7,7,6440,307,True,1,0,2,0,0
+followup,PB04,7,C,True,6603,329,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6584,325,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+followup,PB06,7,C,False,7472,413,,7,7,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D,False,7515,418,,7,7,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+followup,PB16,7,C,True,10482,501,14696.77,10,10,5,0,0,1,0,7,7,6967,351,True,,,2,0,0,D,False,3487,132,7024.88,6,3,2,0,0,0,0,3,0,,,False,0,1,1,0,0
+followup,PB17,7,C,False,10166,556,15214.57,11,11,5,0,0,1,0,8,8,6712,424,True,,,2,0,0,D,True,3442,132,443.58,3,3,2,0,0,0,0,0,0,0,0,True,1,0,1,0,0
+followup,PB18,7,C,False,5643,321,,6,6,3,0,0,0,0,0,0,0,0,True,,,0,1,0,D,True,6819,486,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+followup,PB19,7,C,True,6661,327,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6674,336,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+RC2-PB06,PB06,7,C,True,8876,499,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D,True,8932,504,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+RC2-holdout,H01,7,C,True,6580,372,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,True,6611,374,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+RC2-holdout,H02,7,C,False,5900,459,,7,7,3,0,0,0,0,0,0,0,0,True,,,1,0,0,D,False,7046,529,,8,8,3,0,0,0,0,0,0,0,0,True,,,1,0,0
+RC2-holdout,H03,7,C,True,8367,395,13715.0,8,8,4,0,0,1,0,6,6,6411,298,True,,,2,0,0,D,True,8378,390,12901.71,8,8,4,0,0,1,0,6,6,6418,293,True,0,0,2,0,0
+RC2-holdout,H04,7,C,True,9936,451,12986.85,10,10,5,1,0,1,1,7,7,6506,320,True,,,2,0,0,D,True,10094,451,14060.19,10,10,5,1,0,1,1,7,7,6652,320,True,1,0,2,0,0
+RC2-holdout,H05,7,C,True,7081,287,,5,5,4,0,0,0,0,0,0,0,0,True,,,1,1,0,D,True,7054,278,,5,5,4,0,0,0,0,0,0,0,0,True,,,1,1,0
+frozen D vs ablation,PB05,7,D,True,8569,462,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D-full,True,8537,461,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+frozen D vs ablation,PB05,7,D,True,8569,462,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0,D-history,True,9114,462,,8,8,4,0,0,0,0,0,0,0,0,True,,,2,0,0
+frozen D vs ablation,PB15,7,D,True,9771,446,13547.34,10,10,5,1,0,1,1,7,7,6478,307,True,1,0,2,0,0,D-full,True,9674,458,14333.85,10,10,5,1,0,1,1,7,7,6414,319,True,1,0,2,0,0
+frozen D vs ablation,PB15,7,D,True,9771,446,13547.34,10,10,5,1,0,1,1,7,7,6478,307,True,1,0,2,0,0,D-history,True,10168,446,13789.36,10,10,5,1,0,1,1,7,7,6777,307,True,1,0,2,0,0
+frozen D vs ablation,PB16,7,D,False,3320,151,6157.34,6,3,2,0,0,0,0,3,0,,,False,0,0,2,0,0,D-full,True,10019,472,14583.66,10,10,5,0,0,1,0,7,7,6739,340,True,1,0,2,0,0
+frozen D vs ablation,PB16,7,D,False,3320,151,6157.34,6,3,2,0,0,0,0,3,0,,,False,0,0,2,0,0,D-history,False,11584,612,18381.56,10,10,5,0,0,1,0,7,7,8191,480,True,0,1,2,0,0

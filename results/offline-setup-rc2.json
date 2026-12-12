@@ -1,0 +1,33 @@
+{
+  "code_revision": "bfaa2d8f5e65714e80133fedb62857ab873711a7",
+  "mode": "fresh empty host venv using prewarmed local cache; uv offline mode; no model inference",
+  "sync_command": "UV_PROJECT_ENVIRONMENT=<fresh>/venv uv sync --locked --offline --cache-dir .uv-cache",
+  "sync_exit": 0,
+  "doctor_exit": 0,
+  "doctor": {
+    "capsule_schema": 1,
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "platform_release": "27.2.1",
+    "python": "3.13.9",
+    "sqlite": "3.50.2",
+    "fts5": true,
+    "packages": {
+      "pydantic": "2.14.4",
+      "langgraph": "1.2.25",
+      "langgraph-checkpoint-sqlite": "3.1.3",
+      "PyMuPDF": "1.28.2"
+    },
+    "root_exists": true,
+    "llama_server_on_path": false,
+    "staged_models": [
+      "Qwen3.5-4B-Q4_K_M.gguf"
+    ],
+    "model_file": {
+      "name": "Qwen3.5-4B-Q4_K_M.gguf",
+      "size": 3032091584,
+      "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14"
+    },
+    "exclusive_create": true
+  }
+}

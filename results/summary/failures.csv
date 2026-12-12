@@ -1,0 +1,26 @@
+cohort,variant,category,trials
+A-harness-repair,A,published instead of requested control,1
+A-harness-repair,A,semantic review paused,1
+RC2-holdout,C,semantic review paused,1
+RC2-holdout,D,other unmet rubric or pause,1
+ablations,D-history,draft or step support rejected,1
+followup,C,published instead of requested control,1
+followup,C,semantic review paused,2
+followup,D,invalid plan,1
+followup,D,semantic review paused,1
+main,A,hardware unavailable,1
+main,A,runner error,4
+main,A,semantic review paused,4
+main,B,hardware unavailable,1
+main,B,invalid document ID,3
+main,B,published instead of requested control,1
+main,B,semantic review paused,1
+main,C,hardware unavailable,1
+main,C,invalid document ID,3
+main,C,published instead of requested control,1
+main,C,semantic review paused,1
+main,D,hardware unavailable,1
+main,D,invalid document ID,2
+main,D,invalid plan,1
+main,D,published instead of requested control,1
+main,D,semantic review paused,1

@@ -1,0 +1,29 @@
+{
+  "task": "t3a103cd48c6846c7b0d0c2795938b424",
+  "status": "COMPLETED",
+  "state_revision": 68,
+  "artifact_version": 3,
+  "target": "workspace/output/control-review.md",
+  "approval": "hcec11258ed684da8ba08675dc901a7e3",
+  "human": "Owner explicitly approved exact version and hash; decision relayed through trusted CLI",
+  "output_sha256": "68427e98dd1d6b24019e2a01e93a9513389ba0e31ff295bad2ca29969dee32fe",
+  "exact_byte_match": true,
+  "intents": 1,
+  "receipts": [
+    [
+      "receiptaad28841ec29c458fa8b9c7f9ccd776d3",
+      {
+        "action_id": "aad28841ec29c458fa8b9c7f9ccd776d3",
+        "sha256": "68427e98dd1d6b24019e2a01e93a9513389ba0e31ff295bad2ca29969dee32fe",
+        "approval": "hcec11258ed684da8ba08675dc901a7e3",
+        "outcome": "created",
+        "utc": "2026-12-06T11:47:31.147664+00:00",
+        "consumed": true
+      }
+    ]
+  ],
+  "source_checks": {
+    "incidents.txt": true,
+    "policy.md": true
+  }
+}

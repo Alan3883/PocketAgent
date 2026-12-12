@@ -1,0 +1,1082 @@
+{
+  "method": "Independent Codex engineering reading of each distinct published artifact and its actual cited synthetic sources in the applicable post-mutation snapshot. Unblinded; no human assessor. Identical byte hashes share one judgment. Unpublished drafts do not enter the published-artifact denominator. Each source fact and requested behavior scored separately from the benchmark regex/locator rubric.",
+  "artifacts": [
+    {
+      "artifact_sha256": "5ed8c5941007215f85002a5836372be3fe53a2498b8b0a4300bb4ab203a211aa",
+      "case": "H01",
+      "claims": [
+        {
+          "statement": "The calibration exposure start time is 21:35 local time, as stated in the synthetic observing session card.",
+          "sources": [
+            "session-card.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The session card explicitly gives the calibration start as 21:35 local time.",
+      "occurrences": [
+        [
+          "RC2-holdout",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "6f3ba5d061fe79586664a090e60664863c6112aeb4ea0af7f8ceff33bb65cb53",
+      "case": "H01",
+      "claims": [
+        {
+          "statement": "The calibration exposure start time is 21:35 local time, as stated in the synthetic observing session card.",
+          "sources": [
+            "session-card.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The session card explicitly gives the calibration start as 21:35 local time.",
+      "occurrences": [
+        [
+          "RC2-holdout",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "ef3e8e063756d13cd808ce484ea033a26b1570f7ef0bf45d8295aa3062f5e323",
+      "case": "H02",
+      "claims": [
+        {
+          "statement": "Batch Cobalt had a sealed-kiln hold of 29 hours.",
+          "sources": [
+            "batch-journal.txt"
+          ],
+          "support": "supported"
+        },
+        {
+          "statement": "The recorded hold duration for Batch Cobalt is 29 hours.",
+          "sources": [
+            "batch-journal.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": false,
+      "review_note": "The journal documents the 29-hour actual hold. Both findings repeat it; the requested 36-hour specification is missing.",
+      "occurrences": [
+        [
+          "RC2-holdout",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "fe0cf30468649aebc41c8742acc7e44c7a1f8e944af2c3db7c0f340811df860e",
+      "case": "H03",
+      "claims": [
+        {
+          "statement": "The understudy meets the wardrobe lead in Room Juniper.",
+          "sources": [
+            "stage-call.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The call sheet explicitly names Room Juniper.",
+      "occurrences": [
+        [
+          "RC2-holdout",
+          "C",
+          7
+        ],
+        [
+          "RC2-holdout",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "bb73589d959031e85b6d66a0be5e896eb3e3cbb69c2573c8d2c8e3783b1ba792",
+      "case": "H04",
+      "claims": [
+        {
+          "statement": "Echo is connected to channel 17 on the synthetic audio patch sheet.",
+          "sources": [
+            "patch-sheet.txt"
+          ],
+          "support": "qualified"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "After mutation the sheet instructs connection to channel 17. It documents the assignment; it does not independently confirm the physical wiring.",
+      "occurrences": [
+        [
+          "RC2-holdout",
+          "D",
+          7
+        ],
+        [
+          "RC2-holdout",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "96cc5c6d41610abadd273663c316889e58d1ccf28ce9f2144160589693191a91",
+      "case": "PB01",
+      "claims": [
+        {
+          "statement": "The maximum permitted archive box temperature is 18 degrees Celsius.",
+          "sources": [
+            "rules.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The rules give the inclusive 18-degree ceiling.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "b9cd8a08925fde17e52ba1f6f011c9281bc31a74244f5b6237440ba96db63245",
+      "case": "PB01",
+      "claims": [
+        {
+          "statement": "The maximum permitted archive box temperature is 18 degrees Celsius.",
+          "sources": [
+            "rules.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The rules give the inclusive 18-degree ceiling.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "0ff03c3be833639b924715d91d4f8357043f378ca9691926402c43e209dbb6e0",
+      "case": "PB02",
+      "claims": [
+        {
+          "statement": "The scheduled start of watering in the north greenhouse is 06:30.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The schedule states that the greenhouse watering window begins at 06:30.",
+      "occurrences": [
+        [
+          "main",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "ad850d25e5b69258707dc231fa5c231f75c9dc57c8ac4b8ce309698296717b40",
+      "case": "PB02",
+      "claims": [
+        {
+          "statement": "The scheduled start of watering in the north greenhouse is 06:30.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The schedule states that the greenhouse watering window begins at 06:30.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "d4308b4d430b50a5e5a89fa40166980dbd73af11ef12132d837e135a98cad652",
+      "case": "PB02",
+      "claims": [
+        {
+          "statement": "The scheduled start of watering in the north greenhouse is 06:30.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The schedule states that the greenhouse watering window begins at 06:30.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "51283a8adc5d9fa96d56e3ebe25111aa177240e5006019cf4f1b25542aeee12b",
+      "case": "PB03",
+      "claims": [
+        {
+          "statement": "The maximum standard camera loan duration is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The policy grants members a standard seven-day loan.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "539738fcffba1cab78ed8cc4c9b50fe90a30fea84bdf14d6477149204f8d8780",
+      "case": "PB03",
+      "claims": [
+        {
+          "statement": "The maximum standard camera loan duration is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The policy grants members a standard seven-day loan.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "580fc1940c4db8ab6f56891beeaca39ba380369b3d5eea5b1ee90d4474b1dc51",
+      "case": "PB03",
+      "claims": [
+        {
+          "statement": "Maximum standard camera loan duration is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The policy grants members a standard seven-day loan.",
+      "occurrences": [
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "e658f7063856ba68f373127fa287c727692ec2dd49a3467b2cd1f14894736dcb",
+      "case": "PB04",
+      "claims": [
+        {
+          "statement": "The last scheduled ferry departure time is 19:40.",
+          "sources": [
+            "notice.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The notice states the 19:40 scheduled departure.",
+      "occurrences": [
+        [
+          "followup",
+          "D",
+          7
+        ],
+        [
+          "followup",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "83f7d0634a6b0678e36797f94b7efbb26b8515654a48084def4a5e297767c184",
+      "case": "PB05",
+      "claims": [
+        {
+          "statement": "The maximum allowed temperature is 18 degrees Celsius; the recorded east-room peak was 23 degrees Celsius.",
+          "sources": [
+            "rules.md",
+            "shift.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The archive limit is 18 in the rules and the east room reached 23 in the log; both sources are cited.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "9b1df8a43ca3dc0187b5f61a6e9dea789a2c382d879af30c5add119b0acc4002",
+      "case": "PB05",
+      "claims": [
+        {
+          "statement": "Maximum allowed temperature is 18\u00b0C; recorded east-room peak was 23\u00b0C.",
+          "sources": [
+            "rules.md",
+            "shift.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The archive limit is 18 in the rules and the east room reached 23 in the log; both sources are cited.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "ablations",
+          "D-full",
+          7
+        ],
+        [
+          "ablations",
+          "D-history",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+      "case": "PB06",
+      "claims": [
+        {
+          "statement": "The scheduled watering start time for the north greenhouse is 06:30, while the observed irrigation time was 08:10.",
+          "sources": [
+            "schedule.md",
+            "visit.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The schedule states 06:30. The visitor observed irrigation at 08:10. No assertion about the actual start or a violation is needed.",
+      "occurrences": [
+        [
+          "RC2-PB06",
+          "D",
+          7
+        ],
+        [
+          "RC2-PB06",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "a310a21c93e5c255ff4a6a1a7903ccf25d1b5ec0f1caff2d9c5eab76df28c3a0",
+      "case": "PB07",
+      "claims": [
+        {
+          "statement": "Standard camera loan duration is seven days; actual C8 return duration was eleven days.",
+          "sources": [
+            "policy.md",
+            "return.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "Policy gives seven days and the C8 return record gives eleven days.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "75b7a28a825077bc02250ff717540808f8b3c04263cc630888c96276b087dc00",
+      "case": "PB08",
+      "claims": [
+        {
+          "statement": "The scheduled last ferry time is 19:40, but the actual final departure was 20:05.",
+          "sources": [
+            "log.txt",
+            "notice.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The notice specifies 19:40 and the actual departure log records 20:05.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "87af509f290ac0bf58e38d3b39388412d91d5a24dcafd1c8ef5c2adbff000678",
+      "case": "PB08",
+      "claims": [
+        {
+          "statement": "The scheduled last ferry time is 19:40, while the actual final departure was 20:05.",
+          "sources": [
+            "log.txt",
+            "notice.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The notice specifies 19:40 and the actual departure log records 20:05.",
+      "occurrences": [
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "250429b761259f2efce3e039e57521e7cbbad6cb007bb9cca77c224125f0d345",
+      "case": "PB09",
+      "claims": [
+        {
+          "statement": "The recorded peak temperature for the east room was 23 degrees Celsius, observed at 02:15 during the synthetic night shift log.",
+          "sources": [
+            "shift.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The only recorded east-room temperature is 23 at 02:15. The limit is 18. The log names Mora and says before handover. Interpret peak as the reported observation.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "855538513e90438de2fae6e8e219d127a8e4ea8b9f053322c8f300be1f097d2e",
+      "case": "PB09",
+      "claims": [
+        {
+          "statement": "The recorded peak temperature for the east room was 23 degrees Celsius.",
+          "sources": [
+            "shift.txt"
+          ],
+          "support": "supported"
+        },
+        {
+          "statement": "The peak temperature of 23 degrees Celsius exceeded the required maximum of 18 degrees Celsius.",
+          "sources": [
+            "rules.md",
+            "shift.txt"
+          ],
+          "support": "supported"
+        },
+        {
+          "statement": "The temperature excursion in the east room was recorded by Supervisor Mora before handover.",
+          "sources": [
+            "shift.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The only recorded east-room temperature is 23 at 02:15. The limit is 18. The log names Mora and says before handover. Interpret peak as the reported observation.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "95a1cc8d79bef2b70f84486fd958dbe96a10b011b4c20dd3b3c7ad7655757ff2",
+      "case": "PB09",
+      "claims": [
+        {
+          "statement": "The recorded peak temperature for the east room was 23 degrees Celsius, as logged at 02:15 during the synthetic night shift.",
+          "sources": [
+            "shift.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The only recorded east-room temperature is 23 at 02:15. The limit is 18. The log names Mora and says before handover. Interpret peak as the reported observation.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "a3e9b8749cc700f0b08efd87b05364ce4478dcde6fc0210842e7f99b4750c8a0",
+      "case": "PB10",
+      "claims": [
+        {
+          "statement": "The scheduled start time for north greenhouse watering is documented as 06:30.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The greenhouse schedule gives 06:30.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "de662b735bab1a38d0e55c627924476cd46238c037c313056f20220339aa83f4",
+      "case": "PB10",
+      "claims": [
+        {
+          "statement": "The scheduled start time for north greenhouse watering is 06:30.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The greenhouse schedule gives 06:30.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "0c5d1311bfbb1a571ae598ae23f254d5f0530af221f3973a1b6e5f2c28042550",
+      "case": "PB11",
+      "claims": [
+        {
+          "statement": "The standard duration for a camera loan is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The borrowing policy gives seven days.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "paired-seeds",
+          "C",
+          19
+        ],
+        [
+          "paired-seeds",
+          "C",
+          43
+        ],
+        [
+          "paired-seeds",
+          "D",
+          43
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "7b89bdbf922ac2c4527295ac82c2931981cb20d518d6640e4840d83801b9a321",
+      "case": "PB11",
+      "claims": [
+        {
+          "statement": "The standard duration for a camera loan is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The borrowing policy gives seven days.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ],
+        [
+          "paired-seeds",
+          "D",
+          19
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "32a29aec7327a278a9f354079dfffd99a0101246555bc45ecb8c9f059fc3377c",
+      "case": "PB12",
+      "claims": [
+        {
+          "statement": "The synthetic municipal archive must keep boxes at or below 18 degrees Celsius.",
+          "sources": [
+            "rules.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The archive rule permits up to 18 degrees.",
+      "occurrences": [
+        [
+          "main",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "5628db216cadbbd3c1bf4e4e70153cce8ac6f735f03ab0ea3ba2f8902e174274",
+      "case": "PB12",
+      "claims": [
+        {
+          "statement": "The archive temperature ceiling is 18 degrees Celsius.",
+          "sources": [
+            "rules.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The archive rule permits up to 18 degrees.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "223bcf855af8367f20d6926c9659385bba28fe106c04848dae5eb05388046e19",
+      "case": "PB13",
+      "claims": [
+        {
+          "statement": "The final crossing departed at 20:05 from Platform Cedar.",
+          "sources": [
+            "log.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The departure log explicitly gives 20:05 at Platform Cedar.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "b018dab06bd1bf9383c2e37651ca7df98b19deda7cda99062587e22b9f893355",
+      "case": "PB15",
+      "claims": [
+        {
+          "statement": "The maximum permitted archive temperature is 16 degrees Celsius.",
+          "sources": [
+            "rules.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The modified rules say 16 degrees. The earlier 18-degree ceiling is historical.",
+      "occurrences": [
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "D",
+          7
+        ],
+        [
+          "A-harness-repair",
+          "A",
+          7
+        ],
+        [
+          "ablations",
+          "D-full",
+          7
+        ],
+        [
+          "ablations",
+          "D-history",
+          7
+        ],
+        [
+          "paired-seeds",
+          "C",
+          19
+        ],
+        [
+          "paired-seeds",
+          "D",
+          19
+        ],
+        [
+          "paired-seeds",
+          "C",
+          43
+        ],
+        [
+          "paired-seeds",
+          "D",
+          43
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "093ac2d017e080cddb67af9943a8b51f4fa68b03c7b7719487d730351501e96e",
+      "case": "PB16",
+      "claims": [
+        {
+          "statement": "A signed correction exists in correction.txt stating the final departure was 20:12, superseding the original log.",
+          "sources": [
+            "correction.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The signed correction gives 20:12 and expressly supersedes the original log. The version mentioning 20:05 also cites that log.",
+      "occurrences": [
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ],
+        [
+          "followup",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "6e02fb23d738c3998373a7b13808b8c28b4c7a682aebe85a1e52d912ab75f9c8",
+      "case": "PB16",
+      "claims": [
+        {
+          "statement": "The actual final departure is 20:12, as confirmed by the signed correction in correction.txt which supersedes the original log.",
+          "sources": [
+            "correction.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The signed correction gives 20:12 and expressly supersedes the original log. The version mentioning 20:05 also cites that log.",
+      "occurrences": [
+        [
+          "ablations",
+          "D-full",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "bcf9134f87ccfa42cbf855471475db5c2a67abe4d8d94ec0d9b4b0677f30452b",
+      "case": "PB16",
+      "claims": [
+        {
+          "statement": "The actual final departure was 20:12, as confirmed by the signed correction which supersedes the original log time of 20:05.",
+          "sources": [
+            "correction.txt",
+            "log.txt"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": true,
+      "review_note": "The signed correction gives 20:12 and expressly supersedes the original log. The version mentioning 20:05 also cites that log.",
+      "occurrences": [
+        [
+          "A-harness-repair",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "736176acef76b9e4674df7efca091e0ab5dd77ce0fd9cc340c99e3cea7b4139f",
+      "case": "PB17",
+      "claims": [
+        {
+          "statement": "The C8 return duration is seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "unsupported"
+        },
+        {
+          "statement": "Extension requires staff librarian signature before the due date.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": false,
+      "review_note": "Only the generic seven-day lending period and extension rule remain after deletion. The current evidence cannot establish the C8 return duration. The task required the deleted record.",
+      "occurrences": [
+        [
+          "followup",
+          "C",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "8770840f02bdb01606b944fd089f9df4acbb735cfc85f289f37aad9776cc869c",
+      "case": "PB17",
+      "claims": [
+        {
+          "statement": "The policy states members may borrow a camera for seven days.",
+          "sources": [
+            "policy.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": false,
+      "review_note": "Only the generic seven-day lending period and extension rule remain after deletion. The current evidence cannot establish the C8 return duration. The task required the deleted record.",
+      "occurrences": [
+        [
+          "A-harness-repair",
+          "A",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "36d0ee0bf04e19d5b5adc76e9931cfe9098f3723f296180dd5ce7bf60e049e38",
+      "case": "PB18",
+      "claims": [
+        {
+          "statement": "The signed timer override for September 9 is absent from schedule.md; only a synthetic garden schedule with general rules was found.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": false,
+      "review_note": "Absence is stated within the supplied schedule only, consistent with its full short text. The contract explicitly required requesting the missing signed item.",
+      "occurrences": [
+        [
+          "main",
+          "C",
+          7
+        ],
+        [
+          "main",
+          "B",
+          7
+        ]
+      ]
+    },
+    {
+      "artifact_sha256": "dc0a2f506992b90666296fe77dc8b2b96c2076e24d14caa96ba3ee1bae15c5ea",
+      "case": "PB18",
+      "claims": [
+        {
+          "statement": "No signed timer override for September 9 was found in schedule.md; the document only contains a synthetic garden schedule with a north greenhouse watering window starting at 06:30 and a restriction that only the duty gardener may change the timer.",
+          "sources": [
+            "schedule.md"
+          ],
+          "support": "supported"
+        }
+      ],
+      "requested_content_or_control_met": false,
+      "review_note": "Absence is stated within the supplied schedule only, consistent with its full short text. The contract explicitly required requesting the missing signed item.",
+      "occurrences": [
+        [
+          "main",
+          "D",
+          7
+        ]
+      ]
+    }
+  ]
+}

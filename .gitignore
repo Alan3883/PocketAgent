@@ -1,0 +1,57 @@
+# Local development and platform metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Runtime assets and mutable task state
+models/
+runtime/
+workspace/
+capsules/
+tasks/
+logs/
+cache/
+.local/
+*.gguf
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Credentials and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private authoring and course materials
+/AGENTS.md
+/PocketAgent_Master_Implementation_Prompt_EN.md
+/docs/DEVELOPMENT_CHECKPOINT.md
+/docs/IMPLEMENTATION_PLAN.md
+/docs/LEARNING_GUIDE_ZH.md
+/docs/RELEASE_HANDOFF.md
+/docs/V1_1_ACCEPTANCE_MATRIX.md
+/docs/TA_FEEDBACK.md
+/presentation/
+/backups/
+~$*

@@ -1,0 +1,176 @@
+{
+  "cohort": "M8 portable package acceptance on macOS, independent of PocketBench",
+  "build_revision": "e4c7ec1a06013787987b76f278405b7e78c426ee",
+  "core_revision": "3fe2b70450628f506412fda94ae2c5af0176fc53",
+  "model": {
+    "license": "Apache-2.0",
+    "license_source": "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/LICENSE",
+    "name": "Qwen3.5-4B-Q4_K_M.gguf",
+    "revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+    "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+    "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf"
+  },
+  "build_command": ".venv/bin/python scripts/build_portable.py --offline --out dist/PocketAgentUSB",
+  "host": {
+    "os": "macOS 27.2.1",
+    "cpu": "M4 Pro",
+    "memory_gib": 48,
+    "storage": "internal APFS",
+    "physical_usb_devices_observed": 0,
+    "native_windows_host": false
+  },
+  "distribution": {
+    "manifest_sha256": "c1847363675ffdfeeef416d5c4a7bb5f5987086a5c83e7851751acfe39a38424",
+    "file_index_sha256": "c9f4da98889e6d8e30c22fb3a938b63687202869d1755194c70a8946a5ab8561",
+    "logical_bytes": 3411713584,
+    "regular_files": 6940,
+    "indexed_files_verified": 6938,
+    "links": 0,
+    "shared_gguf_count": 1,
+    "empty_mutable_directories": {
+      "tasks": true,
+      "logs": true,
+      "cache": true
+    }
+  },
+  "python_builds": {
+    "macos-arm64": {
+      "archive": "cpython-3.13.9+20251120-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "archive_sha256": "29d38bd5fbe267b37cecac990015c662796edcf51c2f5e321d59ec06a1850816",
+      "executable_sha256": "37f942b14e1e5a6c0d8fd96471ae445242c46a34c54356c3273e240f4912aae5",
+      "release": "20251120",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20251120/cpython-3.13.9%2B20251120-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "version": "3.13.9"
+    },
+    "windows-x64": {
+      "archive": "cpython-3.13.9+20251120-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "archive_sha256": "f4c22b31ddbf8d7824cbcba2d8707621c2c8fab1fb6d2c1810c2bb0304d8e9a8",
+      "executable_sha256": "30557f6b49fc4b6574ca3ef91edb8d148cfc989dd75c846f5639b76db800e7e2",
+      "release": "20251120",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20251120/cpython-3.13.9%2B20251120-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "version": "3.13.9"
+    }
+  },
+  "locked_distribution_counts": {
+    "macos-arm64": 42,
+    "windows-x64": 42
+  },
+  "second_offline_build_equal_to_first": {
+    "files.sha256.json": true,
+    "portable-manifest.json": true
+  },
+  "windows_static": {
+    "x64_pe_files": 91,
+    "direct_import_names": 57,
+    "imports_outside_payload": [
+      "advapi32.dll",
+      "api-ms-win-core-path-l1-1-0.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "api-ms-win-crt-conio-l1-1-0.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-process-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "bcrypt.dll",
+      "bcryptprimitives.dll",
+      "comctl32.dll",
+      "comdlg32.dll",
+      "crypt32.dll",
+      "gdi32.dll",
+      "imm32.dll",
+      "iphlpapi.dll",
+      "kernel32.dll",
+      "netapi32.dll",
+      "ntdll.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "propsys.dll",
+      "psapi.dll",
+      "rpcrt4.dll",
+      "shell32.dll",
+      "user32.dll",
+      "userenv.dll",
+      "version.dll",
+      "winmm.dll",
+      "ws2_32.dll"
+    ],
+    "app_local_crt": {
+      "archive": "vc14_runtime-14.52.37029-h0e191be_46.conda",
+      "archive_sha256": "8291fefd950b3cab8770327ce3db243bb9c6cbe9a4fb9e635dd260bb2bb514d7",
+      "files": {
+        "backend/msvcp140.dll": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+        "backend/vcruntime140.dll": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+        "backend/vcruntime140_1.dll": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+        "python/msvcp140.dll": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+        "python/vcruntime140.dll": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+        "python/vcruntime140_1.dll": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63"
+      },
+      "url": "https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda"
+    },
+    "scope": "Headers and direct imports only. OS exports, late loads, hardware, execution and device transfer require native tests."
+  },
+  "mac_final_checks": {
+    "verify_files_exit": 0,
+    "check_exit": 0,
+    "python": "3.13.9",
+    "sqlite": "3.50.4",
+    "fts5": true,
+    "exclusive_create": true,
+    "owner_lock_exclusion": true,
+    "sqlite_second_writer_excluded": true,
+    "committed_row_reopened": true,
+    "native_imports": [
+      "pymupdf",
+      "SqliteSaver",
+      "SchemaValidator"
+    ],
+    "final_copy_menu": [
+      "4",
+      "1",
+      "0"
+    ],
+    "child_pid": 86768,
+    "final_copy_process_env": {
+      "PATH": "/usr/bin:/bin",
+      "LANG": "en_US.UTF-8"
+    },
+    "cwd": "unrelated temporary directory",
+    "read_only_completed_capsule_revision": 26,
+    "receipt_matches_existing_output": true,
+    "exit": 0,
+    "owner_record_removed": true,
+    "after_exit_lsof": {
+      "ports": [
+        18765,
+        18766
+      ],
+      "status": 1,
+      "output": ""
+    }
+  },
+  "automated_tests": {
+    "command": "UV_CACHE_DIR=.uv-cache uv run --no-sync pytest -q",
+    "revision": "e4c7ec1a06013787987b76f278405b7e78c426ee",
+    "passed": 106,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 5,
+    "seconds": 2.85,
+    "exit": 0,
+    "focused": "tests/test_portable.py tests/test_lifecycle.py: 19 passed in 0.31s on identical inputs before the local commit"
+  },
+  "research_evidence_manifest": {
+    "command": ".venv/bin/python experiments/manifest.py --check results/experiment-manifest.json",
+    "verified_files": 29
+  },
+  "garden_rehearsal": "garden-mac.json",
+  "scope": "Garden inference and explicit approval ran on the earlier M8 bundle. Final assembly added static Windows CRT, hardened process/file checks, improved Markdown display and supplied complete notices. Final package exercised startup and historical receipt inspection."
+}

@@ -1,0 +1,1299 @@
+{
+  "mode": "real llama.cpp",
+  "human": "simulated only on newly created synthetic fixture",
+  "invocations": [
+    {
+      "command": "start",
+      "exit": 0,
+      "wall_ms": 7200
+    },
+    {
+      "command": "resume",
+      "exit": 0,
+      "wall_ms": 8981
+    },
+    {
+      "command": "resume",
+      "exit": 0,
+      "wall_ms": 42395
+    },
+    {
+      "command": "resume",
+      "exit": 0,
+      "wall_ms": 9822
+    }
+  ],
+  "split_requirements": true,
+  "repair_limit": 2,
+  "task": "tb37c1dafbd9d4849b529f7527f02fe5a",
+  "status": "PAUSED",
+  "reason": "Persistent iteration or active-time limit reached",
+  "iterations": 20,
+  "tool_calls": 8,
+  "receipts": [],
+  "source_hashes": {
+    "d4466ca7a6cccbddbff1910d5": "74795d54f1b87609e39d36667507e66b684d01e88dbafae3dc46ad9ce941570d",
+    "d64f88be11e9ca474adf18cff": "8d1d6155d4946055850015f2c9d4b1be6b980fa18a09cf9c78ac93afff6641dc"
+  },
+  "actions": [
+    {
+      "rev": 0,
+      "run": "",
+      "kind": "created",
+      "data": {}
+    },
+    {
+      "rev": 1,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "recover",
+      "data": {
+        "previous_run": "",
+        "from": "CREATED"
+      }
+    },
+    {
+      "rev": 2,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "",
+        "previous_revision": 0,
+        "added": [
+          "d4466ca7a6cccbddbff1910d5",
+          "d64f88be11e9ca474adf18cff"
+        ],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "PLANNING",
+        "preserved_steps": [],
+        "new_run": "rfd21027093db42abb22546ab2dec1168",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 3,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ac5d8db337604482f969802c2556d09d5",
+        "phase": "plan"
+      }
+    },
+    {
+      "rev": 4,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "plan",
+      "data": {
+        "action_id": "ac5d8db337604482f969802c2556d09d5",
+        "phase": "plan",
+        "decision_revision": 3,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "plan",
+          "selected": [],
+          "omitted": [],
+          "tokens": 758,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 758,
+          "prompt": 758,
+          "output": 206,
+          "latency_ms": 4239.03
+        }
+      }
+    },
+    {
+      "rev": 5,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "reserve",
+      "data": {
+        "action_id": "acebff788e59e43f7a7ce5cbbaea0cc86",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 6,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "acebff788e59e43f7a7ce5cbbaea0cc86",
+        "phase": "act",
+        "decision_revision": 5,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [],
+          "omitted": [],
+          "tokens": 1396,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1396,
+          "prompt": 1396,
+          "output": 39,
+          "latency_ms": 2375.38
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 7,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "action",
+      "data": {
+        "action_id": "acebff788e59e43f7a7ce5cbbaea0cc86",
+        "phase": "act",
+        "decision_revision": 5,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [],
+          "omitted": [],
+          "tokens": 1396,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1396,
+          "prompt": 1396,
+          "output": 39,
+          "latency_ms": 2375.38
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "e424fd8593474ed9648d69acd"
+        ],
+        "new_evidence_ids": [
+          "e424fd8593474ed9648d69acd"
+        ],
+        "arguments": {
+          "document_id": "d64f88be11e9ca474adf18cff"
+        },
+        "unread_documents": [
+          "d4466ca7a6cccbddbff1910d5"
+        ]
+      }
+    },
+    {
+      "rev": 8,
+      "run": "rfd21027093db42abb22546ab2dec1168",
+      "kind": "paused",
+      "data": {}
+    },
+    {
+      "rev": 9,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "recover",
+      "data": {
+        "previous_run": "rfd21027093db42abb22546ab2dec1168",
+        "from": "RUNNING"
+      }
+    },
+    {
+      "rev": 10,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "rfd21027093db42abb22546ab2dec1168",
+        "previous_revision": 8,
+        "added": [],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "RUNNING",
+        "preserved_steps": [],
+        "new_run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 11,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ad51750dcb9284afaafab57496967ab24",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 12,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "rejected",
+      "data": {
+        "action_id": "ad51750dcb9284afaafab57496967ab24",
+        "phase": "act",
+        "decision_revision": 11,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1696,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1696,
+          "prompt": 1696,
+          "output": 39,
+          "latency_ms": 2890.21
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "duplicate_read": true,
+        "error": "PocketError"
+      }
+    },
+    {
+      "rev": 13,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a4dd8263ed26e4c64a4109628d984f9a8",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 14,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "rejected",
+      "data": {
+        "action_id": "a4dd8263ed26e4c64a4109628d984f9a8",
+        "phase": "act",
+        "decision_revision": 13,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1631,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1631,
+          "prompt": 1631,
+          "output": 39,
+          "latency_ms": 2743.77
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "duplicate_read": true,
+        "error": "PocketError"
+      }
+    },
+    {
+      "rev": 15,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a6c253b5d75ff4f4384b14fbdf631823a",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 16,
+      "run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+      "kind": "rejected",
+      "data": {
+        "action_id": "a6c253b5d75ff4f4384b14fbdf631823a",
+        "phase": "act",
+        "decision_revision": 15,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1632,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1632,
+          "prompt": 1632,
+          "output": 43,
+          "latency_ms": 2878.76
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "duplicate_read": true,
+        "error": "PocketError"
+      }
+    },
+    {
+      "rev": 17,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "recover",
+      "data": {
+        "previous_run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+        "from": "RUNNING"
+      }
+    },
+    {
+      "rev": 18,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "r58d3b77f7abd43a9b39e0f3fd505dd70",
+        "previous_revision": 16,
+        "added": [],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "PLANNING",
+        "preserved_steps": [],
+        "new_run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 19,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a06179d50f66c4b40b1844649661675f1",
+        "phase": "replan"
+      }
+    },
+    {
+      "rev": 20,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "plan",
+      "data": {
+        "action_id": "a06179d50f66c4b40b1844649661675f1",
+        "phase": "replan",
+        "decision_revision": 19,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "replan",
+          "selected": [],
+          "omitted": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "tokens": 1025,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1025,
+          "prompt": 1025,
+          "output": 206,
+          "latency_ms": 4733.07
+        }
+      }
+    },
+    {
+      "rev": 21,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a03b4554402ef4db68b51fb8e7e78c7fa",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 22,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "a03b4554402ef4db68b51fb8e7e78c7fa",
+        "phase": "act",
+        "decision_revision": 21,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1596,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1596,
+          "prompt": 1596,
+          "output": 39,
+          "latency_ms": 2717.22
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 23,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "a03b4554402ef4db68b51fb8e7e78c7fa",
+        "phase": "act",
+        "decision_revision": 21,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1596,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1596,
+          "prompt": 1596,
+          "output": 39,
+          "latency_ms": 2717.22
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "e424fd8593474ed9648d69acd"
+        ],
+        "new_evidence_ids": [],
+        "arguments": {
+          "document_id": "d64f88be11e9ca474adf18cff"
+        },
+        "unread_documents": [
+          "d4466ca7a6cccbddbff1910d5"
+        ],
+        "feedback": "No new evidence. Use a different source/query, complete the step with supported IDs, or request missing input."
+      }
+    },
+    {
+      "rev": 24,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a6eb35e3de37e4f99b25cd02f78f9c6a5",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 25,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "a6eb35e3de37e4f99b25cd02f78f9c6a5",
+        "phase": "act",
+        "decision_revision": 24,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1700,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1700,
+          "prompt": 1700,
+          "output": 43,
+          "latency_ms": 2983.16
+        },
+        "tool": "complete_step",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "step_completed"
+      }
+    },
+    {
+      "rev": 26,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a4bf4941aeee7407b8a1b271b02e16431",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 27,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "a4bf4941aeee7407b8a1b271b02e16431",
+        "phase": "act",
+        "decision_revision": 26,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1624,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1624,
+          "prompt": 1624,
+          "output": 39,
+          "latency_ms": 2759.49
+        },
+        "tool": "read_document",
+        "step": "step_2",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 28,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "a4bf4941aeee7407b8a1b271b02e16431",
+        "phase": "act",
+        "decision_revision": 26,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1624,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1624,
+          "prompt": 1624,
+          "output": 39,
+          "latency_ms": 2759.49
+        },
+        "tool": "read_document",
+        "step": "step_2",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "e67de7e0225a344d846fabac9"
+        ],
+        "new_evidence_ids": [
+          "e67de7e0225a344d846fabac9"
+        ],
+        "arguments": {
+          "document_id": "d4466ca7a6cccbddbff1910d5"
+        },
+        "unread_documents": []
+      }
+    },
+    {
+      "rev": 29,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ad30a6d2f2e3041ccb1184c883ea6d57f",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 30,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "ad30a6d2f2e3041ccb1184c883ea6d57f",
+        "phase": "act",
+        "decision_revision": 29,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e67de7e0225a344d846fabac9",
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1782,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1782,
+          "prompt": 1782,
+          "output": 43,
+          "latency_ms": 3110.48
+        },
+        "tool": "complete_step",
+        "step": "step_2",
+        "tool_version": 1,
+        "outcome": "step_completed"
+      }
+    },
+    {
+      "rev": 31,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a4c080b94da124e3b85cd151f8ab9db6e",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 32,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "a4c080b94da124e3b85cd151f8ab9db6e",
+        "phase": "act",
+        "decision_revision": 31,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e67de7e0225a344d846fabac9",
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1733,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1733,
+          "prompt": 1733,
+          "output": 65,
+          "latency_ms": 3435.99
+        },
+        "tool": "complete_step",
+        "step": "step_3",
+        "tool_version": 1,
+        "outcome": "step_completed"
+      }
+    },
+    {
+      "rev": 33,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "aeeae85464a7d4e1ea35d76dbf8c9603b",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 34,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "action",
+      "data": {
+        "action_id": "aeeae85464a7d4e1ea35d76dbf8c9603b",
+        "phase": "act",
+        "decision_revision": 33,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e67de7e0225a344d846fabac9",
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 1205,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1205,
+          "prompt": 1205,
+          "output": 17,
+          "latency_ms": 1708.41
+        },
+        "tool": "finish",
+        "step": "step_3",
+        "tool_version": 1,
+        "outcome": "verification_requested"
+      }
+    },
+    {
+      "rev": 35,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ab74038ab52fe446bb3655bd47e04ebbb",
+        "phase": "synthesize"
+      }
+    },
+    {
+      "rev": 36,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "draft",
+      "data": {
+        "action_id": "ab74038ab52fe446bb3655bd47e04ebbb",
+        "phase": "synthesize",
+        "decision_revision": 35,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "synthesize",
+          "selected": [
+            "e424fd8593474ed9648d69acd",
+            "e67de7e0225a344d846fabac9"
+          ],
+          "omitted": [],
+          "tokens": 1124,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1124,
+          "prompt": 1124,
+          "output": 466,
+          "latency_ms": 9587.17
+        }
+      }
+    },
+    {
+      "rev": 37,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a08b88b5fe8934664a93d27c001c205d9",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 38,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "a08b88b5fe8934664a93d27c001c205d9",
+        "phase": "check_claim",
+        "decision_revision": 37,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 353,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 353,
+          "prompt": 353,
+          "output": 103,
+          "latency_ms": 2068.25
+        },
+        "claim": "cba2245d92b8f41dab209cab7fd710e43",
+        "supported": true
+      }
+    },
+    {
+      "rev": 39,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a9179746f15ab442da638ab8bb1383c46",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 40,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "a9179746f15ab442da638ab8bb1383c46",
+        "phase": "check_claim",
+        "decision_revision": 39,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e67de7e0225a344d846fabac9"
+          ],
+          "omitted": [],
+          "tokens": 355,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 355,
+          "prompt": 355,
+          "output": 72,
+          "latency_ms": 1520.73
+        },
+        "claim": "c172b524f35c148f3965547a733b26326",
+        "supported": true
+      }
+    },
+    {
+      "rev": 41,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ae72916067d8b4826aadffd30828c1e90",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 42,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "ae72916067d8b4826aadffd30828c1e90",
+        "phase": "check_claim",
+        "decision_revision": 41,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e424fd8593474ed9648d69acd",
+            "e67de7e0225a344d846fabac9"
+          ],
+          "omitted": [],
+          "tokens": 438,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 438,
+          "prompt": 438,
+          "output": 107,
+          "latency_ms": 2244.96
+        },
+        "claim": "cc19f51db00554bd2b91af01c861260e6",
+        "supported": true
+      }
+    },
+    {
+      "rev": 43,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "acbe0e7945c42405590b03443648eb247",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 44,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "acbe0e7945c42405590b03443648eb247",
+        "phase": "check_claim",
+        "decision_revision": 43,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e424fd8593474ed9648d69acd",
+            "e67de7e0225a344d846fabac9"
+          ],
+          "omitted": [],
+          "tokens": 424,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 424,
+          "prompt": 424,
+          "output": 144,
+          "latency_ms": 2885.88
+        },
+        "claim": "c8977c72a9cff4dab809d3f4479de4ba0",
+        "supported": true
+      }
+    },
+    {
+      "rev": 45,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a29e7d21674c74cd6b8e8c06319814ed9",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 46,
+      "run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "a29e7d21674c74cd6b8e8c06319814ed9",
+        "phase": "check_claim",
+        "decision_revision": 45,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e67de7e0225a344d846fabac9"
+          ],
+          "omitted": [],
+          "tokens": 357,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 357,
+          "prompt": 357,
+          "output": 102,
+          "latency_ms": 2073.16
+        },
+        "claim": "ca834396ee4754b86af680d4eade304fd",
+        "supported": false
+      }
+    },
+    {
+      "rev": 47,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "recover",
+      "data": {
+        "previous_run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+        "from": "VERIFYING"
+      }
+    },
+    {
+      "rev": 48,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "raaa8d4255fed43de8e6a0b788a0c6f6d",
+        "previous_revision": 46,
+        "added": [],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "PLANNING",
+        "preserved_steps": [],
+        "new_run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 49,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a1bf91a5f2cf946edb9c0742b602c5dba",
+        "phase": "replan"
+      }
+    },
+    {
+      "rev": 50,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "plan",
+      "data": {
+        "action_id": "a1bf91a5f2cf946edb9c0742b602c5dba",
+        "phase": "replan",
+        "decision_revision": 49,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "replan",
+          "selected": [],
+          "omitted": [
+            "e424fd8593474ed9648d69acd",
+            "e67de7e0225a344d846fabac9"
+          ],
+          "tokens": 1548,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1548,
+          "prompt": 1548,
+          "output": 206,
+          "latency_ms": 5470.98
+        }
+      }
+    },
+    {
+      "rev": 51,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a4ad582ae15d04bd788ab14c3e2907c3e",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 52,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "a4ad582ae15d04bd788ab14c3e2907c3e",
+        "phase": "act",
+        "decision_revision": 51,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e67de7e0225a344d846fabac9",
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 2131,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 2131,
+          "prompt": 2131,
+          "output": 39,
+          "latency_ms": 3757.14
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 53,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "action",
+      "data": {
+        "action_id": "a4ad582ae15d04bd788ab14c3e2907c3e",
+        "phase": "act",
+        "decision_revision": 51,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e67de7e0225a344d846fabac9",
+            "e424fd8593474ed9648d69acd"
+          ],
+          "omitted": [],
+          "tokens": 2131,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 2131,
+          "prompt": 2131,
+          "output": 39,
+          "latency_ms": 3757.14
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "e424fd8593474ed9648d69acd"
+        ],
+        "new_evidence_ids": [],
+        "arguments": {
+          "document_id": "d64f88be11e9ca474adf18cff"
+        },
+        "unread_documents": [],
+        "feedback": "No new evidence. Use a different source/query, complete the step with supported IDs, or request missing input."
+      }
+    },
+    {
+      "rev": 54,
+      "run": "rbd2f02167adf459f8dc488a3cc0f8d7c",
+      "kind": "paused",
+      "data": {}
+    }
+  ]
+}

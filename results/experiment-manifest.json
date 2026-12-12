@@ -1,0 +1,512 @@
+{
+  "schema": 1,
+  "candidate": "1.1.0rc2",
+  "frozen_production": "3fe2b70",
+  "environment": {
+    "mac-apfs": {
+      "system": "Darwin",
+      "version": "27.2.1",
+      "arch": "arm64",
+      "cpu": "Apple M4 Pro, 12 cores",
+      "ram_gib": 48,
+      "filesystem": "internal APFS",
+      "python": "3.13.9",
+      "sqlite": "3.50.2",
+      "packages": {
+        "pydantic": "2.14.4",
+        "langgraph": "1.2.25",
+        "langgraph-checkpoint-sqlite": "3.1.3",
+        "PyMuPDF": "1.28.2"
+      }
+    }
+  },
+  "model": {
+    "qwen": {
+      "file": {
+        "name": "Qwen3.5-4B-Q4_K_M.gguf",
+        "size": 3032091584,
+        "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14"
+      },
+      "quantization": "Q4_K_M",
+      "runtime": "llama.cpp b13023-7258196bf; Metal",
+      "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "temperature": 0,
+      "context": 8192,
+      "output_reserve": 1536,
+      "margin": 256,
+      "slots": 1,
+      "thinking": false,
+      "serving": "local numeric loopback. Benchmark timings use a warm model."
+    }
+  },
+  "datasets": {
+    "pocketbench-v1": "d51ea0ebd03fc02a2a71bf3bbd77c9447199e8de2fb0c2a3a6e48522aaede22d",
+    "holdout-v1": "2b2f7c97bdeabfb742ed447a61c307c35496d211b99ad96a674604007b15418c"
+  },
+  "risk_sources": {
+    "incidents.txt": "74795d54f1b87609e39d36667507e66b684d01e88dbafae3dc46ad9ce941570d",
+    "policy.md": "8d1d6155d4946055850015f2c9d4b1be6b980fa18a09cf9c78ac93afff6641dc"
+  },
+  "notes": "Recorded provenance distinguishes exact code/fingerprints from first retained snapshots. Before the first commit the precise transient source tree was not captured. Seeds are sampling seeds only for generation. Checksums certify archived bytes, not semantic truth.",
+  "files": [
+    {
+      "file": "results/pocketbench-main.jsonl",
+      "group": "original",
+      "sha256": "c3bb4baec44490f884b4ffb9a83d442ef67739e9b58f1a7f446d0d64a812363c",
+      "records": 80,
+      "runtime_or_best_available_attribution": "1998d83",
+      "harness_or_snapshot_revision": "1998d83",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "pocketbench.score at 1998d83"
+    },
+    {
+      "file": "results/pocketbench-a-recovery.jsonl",
+      "group": "runner correction",
+      "sha256": "b3619da57b956216a57df79797c5241b277c7d3ae3261f55b56c4f0b5c4741cc",
+      "records": 4,
+      "runtime_or_best_available_attribution": "1998d83 plus A-only interrupted scratch handoff recorded in d4705fa",
+      "harness_or_snapshot_revision": "d4705fa",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "original mechanical rubric; four original ERROR keys"
+    },
+    {
+      "file": "results/pocketbench-ablations.jsonl",
+      "group": "paired model ablations",
+      "sha256": "56b0e0e8f12f8b58226137aea2048e7e69211ccfd9685b68b2260627485e5a14",
+      "records": 6,
+      "runtime_or_best_available_attribution": "1998d83",
+      "harness_or_snapshot_revision": "1998d83",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "original mechanical rubric; controls in main"
+    },
+    {
+      "file": "results/pocketbench-repeats.jsonl",
+      "group": "paired model seeds",
+      "sha256": "4f99a8a8c1887685f63169a4ef414cfa2c2f5b8cf0d6ff2dc386a5585f2192f0",
+      "records": 8,
+      "runtime_or_best_available_attribution": "1998d83",
+      "harness_or_snapshot_revision": "1998d83",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        19,
+        43
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "original mechanical rubric"
+    },
+    {
+      "file": "results/pocketbench-effects.jsonl",
+      "group": "paired file effects",
+      "sha256": "cf85c55c759560ee84fc6fdd442d54639a0702f801f83c77b567a9d95fef0152",
+      "records": 6,
+      "runtime_or_best_available_attribution": "1998d83",
+      "harness_or_snapshot_revision": "d4705fa",
+      "model_profile": "qwen",
+      "model_activity": "one real preparation, then six no-generation crash arms",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "PB11 bytes/inode/mtime/exit/receipt"
+    },
+    {
+      "file": "results/step-pair-rc2.jsonl",
+      "group": "paired recovery mechanism",
+      "sha256": "88e0d5a1d638176c7f2bc2e7265b96bf015384fbc1b7425db37be725e392ac93",
+      "records": 2,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "42a3c81",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "pocketbench-v1",
+      "scoring": "archive two-step copied prefix; current content, identical hashes, zero stale refs and one receipt"
+    },
+    {
+      "file": "results/pocketbench-followup-part1.jsonl",
+      "group": "known-case grammar regression",
+      "sha256": "d1f7e3310313c9c471d9474b7a153f80f8456210526db9f2a7a99bdeb9eb5b3a",
+      "records": 2,
+      "runtime_or_best_available_attribution": "001fc61",
+      "harness_or_snapshot_revision": "001fc61",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "pocketbench.score; PB04 initial shard",
+      "recorded_fingerprints": [
+        "1dedfae061ad65eccd43a95f0ad277205e4ff5222d9b40aad1ae0bfa4e3b309c"
+      ]
+    },
+    {
+      "file": "results/pocketbench-followup.jsonl",
+      "group": "known-case grammar regression",
+      "sha256": "8e44df41df1dcb491e10e0cc456f4c828953007d70b3ce51354278bd555453a8",
+      "records": 10,
+      "runtime_or_best_available_attribution": "001fc61",
+      "harness_or_snapshot_revision": "001fc61",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "pocketbench.score; reuse part1, ten additional keys",
+      "recorded_fingerprints": [
+        "1dedfae061ad65eccd43a95f0ad277205e4ff5222d9b40aad1ae0bfa4e3b309c"
+      ]
+    },
+    {
+      "file": "results/pocketbench-diagnostics.jsonl",
+      "group": "known-case scope regression",
+      "sha256": "c3aba33ea33ad4ce0f9f7949b99f8a96276053ba2c0a18ed2a4156d1fbeb02f7",
+      "records": 2,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "3fe2b70",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "pocketbench.score; PB06 only",
+      "recorded_fingerprints": [
+        "beccbf81b410326c530f5dc226fddbd4b92f35220ccb11d67187e8bd1fe21206"
+      ]
+    },
+    {
+      "file": "results/holdout-rc2.jsonl",
+      "group": "independent first-pass holdout",
+      "sha256": "76b5cad8e9434f985a62ac98fb79e5497b79fa820b7668620240627e4fcde258",
+      "records": 10,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "3fe2b70",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "holdout-v1",
+      "scoring": "pocketbench.score; f8ec8ab preregistration",
+      "recorded_fingerprints": [
+        "beccbf81b410326c530f5dc226fddbd4b92f35220ccb11d67187e8bd1fe21206"
+      ]
+    },
+    {
+      "file": "results/capabilities-b13023.jsonl",
+      "group": "single-turn development probes",
+      "sha256": "74d569a64540a46897c96a73430e6ebecd04fc2e759f034df6ccbc0b1077f7fa",
+      "records": 30,
+      "runtime_or_best_available_attribution": "original working tree captured in bbbfddc",
+      "harness_or_snapshot_revision": "bbbfddc",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "30 development probes",
+      "scoring": "cases(): tool, step_id and expected arguments"
+    },
+    {
+      "file": "results/capabilities-repaired.jsonl",
+      "group": "single-turn development probes",
+      "sha256": "b0c2da3815fb74dcbde44e45e7332e943e03764439b0201b53ba9531e146f9a5",
+      "records": 30,
+      "runtime_or_best_available_attribution": "intermediate prompt before d79bc0a; exact working-tree revision unavailable",
+      "harness_or_snapshot_revision": "d79bc0a",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "30 development probes",
+      "scoring": "same capability rubric; initial guidance repair"
+    },
+    {
+      "file": "results/capabilities-guided.jsonl",
+      "group": "single-turn development probes",
+      "sha256": "a17163d69de238b5ad31e34a6eb4a90dd0133237e1d6990bcf812d3e1277a67c",
+      "records": 30,
+      "runtime_or_best_available_attribution": "d79bc0a guided prompt",
+      "harness_or_snapshot_revision": "d79bc0a",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "30 development probes",
+      "scoring": "same capability rubric; guided repair"
+    },
+    {
+      "file": "results/retrieval-v1.jsonl",
+      "group": "retrieval",
+      "sha256": "e7708f80709a647b72cc1a764c78796a725ce444056c3969495bf94254605d4b",
+      "records": 20,
+      "runtime_or_best_available_attribution": "1998d83 retrieval path",
+      "harness_or_snapshot_revision": "5ae507c",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "pocketbench-v1",
+      "scoring": "macro precision/recall on positive gold chunk locators"
+    },
+    {
+      "file": "results/citations-rc1.jsonl",
+      "group": "semantic controls",
+      "sha256": "c71917e5ad9f7bd0d274385713a35f42a80ab77a776ca8dc3d516bb8bd784b2f",
+      "records": 4,
+      "runtime_or_best_available_attribution": "4ed3e0a",
+      "harness_or_snapshot_revision": "4ed3e0a",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "citation_probe.CASES, frozen at 4ed3e0a",
+      "scoring": "supported versus predefined expected boolean"
+    },
+    {
+      "file": "results/citations-rc2-replay.jsonl",
+      "group": "semantic controls",
+      "sha256": "84d6923c8f73803cd67271e7972bb5d93b93ca7fb9ba72a205ab2f2e68172f26",
+      "records": 4,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "3fe2b70",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "citations-rc1.jsonl",
+      "scoring": "guard applied to identical saved model verdicts"
+    },
+    {
+      "file": "results/reformulation-rc1.jsonl",
+      "group": "tool regression",
+      "sha256": "e18a65a7cc3d78533ad9258ed1660287a62bb6e8e950be679d1c24fd918b356b",
+      "records": 3,
+      "runtime_or_best_available_attribution": "4ed3e0a",
+      "harness_or_snapshot_revision": "4ed3e0a",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "empty search, new query with hits, read a returned ID"
+    },
+    {
+      "file": "results/offline-mac-a.json",
+      "group": "offline development demo",
+      "sha256": "0ae41d46717355f8cb9e1c1593530627331bdf22070696249bf9cdc3c1c48297",
+      "records": 1,
+      "runtime_or_best_available_attribution": "pre-commit runtime captured in bbbfddc",
+      "harness_or_snapshot_revision": "bbbfddc",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "CLI terminal state, exact receipt if published"
+    },
+    {
+      "file": "results/offline-mac-b.json",
+      "group": "offline development demo",
+      "sha256": "22c7cbada05d97b0b56a33445f0a952ee07525bb0cfbb2f69bd4affa01aa3bdf",
+      "records": 1,
+      "runtime_or_best_available_attribution": "pre-commit runtime captured in bbbfddc",
+      "harness_or_snapshot_revision": "bbbfddc",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "two requirements, CLI terminal state and receipt"
+    },
+    {
+      "file": "results/offline-mac-rc2.json",
+      "group": "offline RC rehearsal",
+      "sha256": "af5394a9b88bb10bc3329a9beb07a44d24f9d32213fc545bad68e0c784696fea",
+      "records": 1,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "3fe2b70",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "two requirements, max two declared repairs, exact end state"
+    },
+    {
+      "file": "results/presentation-mac-rc2.json",
+      "group": "offline presentation",
+      "sha256": "61795d64de2e47457a2220dfc43350da687cf4405eccf416d40ef90099d2c8a0",
+      "records": 1,
+      "runtime_or_best_available_attribution": "3fe2b70",
+      "harness_or_snapshot_revision": "42a3c81",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "pocketbench-v1",
+      "scoring": "PB06 garden via public CLI, paused/moved/resumed, simulated approval"
+    },
+    {
+      "file": "results/live-citation-v1.json",
+      "group": "owner task history",
+      "sha256": "e64174cb1e0d39a3da84cedaff9bd5aa96d5460f41e721ea2e4ec2d4b2091171",
+      "records": 1,
+      "runtime_or_best_available_attribution": "historic live task, captured by d79bc0a",
+      "harness_or_snapshot_revision": "d79bc0a",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "preserved original local citation failure"
+    },
+    {
+      "file": "results/live-citation-v3-review.json",
+      "group": "owner task history",
+      "sha256": "84ac24ccde7c74343a23d766ea30ffce66256090d8e40109bb4de23065b435e2",
+      "records": 1,
+      "runtime_or_best_available_attribution": "review revisions d79bc0a through 0032629",
+      "harness_or_snapshot_revision": "0032629",
+      "model_profile": "qwen",
+      "model_activity": "generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [
+        7
+      ],
+      "dataset": "risk",
+      "scoring": "two isolated findings and contract coverage after restricted grant"
+    },
+    {
+      "file": "results/owner-publication-v3.json",
+      "group": "owner publication",
+      "sha256": "4c3af03160ac3acc42db33f5d25a34f2a3051ed85babfdf489e4ccdc8b737e8f",
+      "records": 1,
+      "runtime_or_best_available_attribution": "1998d83 evidence snapshot",
+      "harness_or_snapshot_revision": "1998d83",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "risk",
+      "scoring": "exact authorized v3 bytes/intent/receipt/source identity; no new inference"
+    },
+    {
+      "file": "results/launcher-mac-rc2.json",
+      "group": "lifecycle",
+      "sha256": "ecf36471c1a63265246a93802a7b3cc7a66b09ddd81cc270fe750c3fe5e649d3",
+      "records": 1,
+      "runtime_or_best_available_attribution": "launcher 5ae507c on RC2",
+      "harness_or_snapshot_revision": "42a3c81",
+      "model_profile": "qwen",
+      "model_activity": "model loaded, no generation",
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "launcher",
+      "scoring": "real owned PID, readiness, graceful exit and port release"
+    },
+    {
+      "file": "results/semantic-review.json",
+      "group": "independent engineering adjudication",
+      "sha256": "52c856482e0d73646d795775805b8079cf1a716c1d12e64c1c7fa3e6898489b1",
+      "records": 1,
+      "runtime_or_best_available_attribution": "artifact-by-artifact; see occurrences",
+      "harness_or_snapshot_revision": "42a3c81",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "published artifact hashes from measured cohorts",
+      "scoring": "unblinded Codex reading of frozen sources; not Qwen/human grading"
+    },
+    {
+      "file": "results/verification-rc2.json",
+      "group": "final candidate verification",
+      "sha256": "9af41405679c3ac6a2f09c77177abab02dad019f94053d15e4c9d98005899a24",
+      "records": 1,
+      "runtime_or_best_available_attribution": "bfaa2d8; unchanged production 3fe2b70",
+      "harness_or_snapshot_revision": "bfaa2d8",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "temporary pytest fixtures",
+      "scoring": "test assertions, exact exit and warning counts"
+    },
+    {
+      "file": "results/offline-setup-rc2.json",
+      "group": "final candidate verification",
+      "sha256": "53a6b85f74c4187232d8cff34e92d86d3e8d0bdcd1e44ca1f0dea51e1f6ff3c7",
+      "records": 1,
+      "runtime_or_best_available_attribution": "bfaa2d8; unchanged production 3fe2b70",
+      "harness_or_snapshot_revision": "bfaa2d8",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "fresh temporary venv and staged local GGUF",
+      "scoring": "offline locked install, doctor, GGUF hash, FTS5 and exclusive creation"
+    },
+    {
+      "file": "results/windows-assets-rc2.json",
+      "group": "portable deployment preparation",
+      "sha256": "d9f2be2e34a07f7b70bec1f687a8bbbe6fab68dcd2ad770bee81c0482dbf83f8",
+      "records": 1,
+      "runtime_or_best_available_attribution": "scripts/local_server.py at bfaa2d8",
+      "harness_or_snapshot_revision": "bfaa2d8",
+      "model_profile": null,
+      "model_activity": null,
+      "execution_environment": "mac-apfs",
+      "seeds": [],
+      "dataset": "pinned b13023 Windows x64 CPU archive",
+      "scoring": "Mac static ZIP CRC, extracted PE machine and digest; no Windows execution"
+    }
+  ]
+}

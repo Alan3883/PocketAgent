@@ -1,0 +1,3 @@
+Synthetic incident register
+Incident W-42: a USD 16,000 wire transfer was released with one reviewer.
+The controller gave written approval the following day.

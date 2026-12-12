@@ -1,0 +1,67 @@
+{
+  "scope": "Three synthetic deployment rehearsals, December 11, 2026. Read-only extract from closed domain databases and report bytes on the physical exFAT bundle. Host attribution uses the latest preceding timestamped launcher start (per-platform backend executable). Separate from PocketBench. No network-disconnection or power-loss measurement.",
+  "bundle_manifest_sha256": "408a9e962fb2e1a306cd6941d90ded784ce8420146cfda4be75642c118f0b151",
+  "model": "Qwen3.5-4B-Q4_K_M.gguf",
+  "demos": [
+    {
+      "demo": "archive",
+      "start_host_from_log": "macos-arm64",
+      "finish_host_from_log": "macos-arm64",
+      "status": "COMPLETED",
+      "revision": 32,
+      "pause_revisions": [
+        10
+      ],
+      "review_revision": 29,
+      "changed_documents_on_last_open": 1,
+      "invalidated_objects_on_last_open": 3,
+      "prior_run_changed": true,
+      "receipt_count": 1,
+      "approved_draft_intent_receipt_output_sha256": "b018dab06bd1bf9383c2e37651ca7df98b19deda7cda99062587e22b9f893355",
+      "bytes": 288,
+      "cited_sources": [
+        "rules.md"
+      ]
+    },
+    {
+      "demo": "garden",
+      "start_host_from_log": "macos-arm64",
+      "finish_host_from_log": "windows-x64",
+      "status": "COMPLETED",
+      "revision": 26,
+      "pause_revisions": [
+        8
+      ],
+      "review_revision": 23,
+      "changed_documents_on_last_open": 0,
+      "invalidated_objects_on_last_open": 0,
+      "prior_run_changed": true,
+      "receipt_count": 1,
+      "approved_draft_intent_receipt_output_sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+      "bytes": 506,
+      "cited_sources": [
+        "schedule.md",
+        "visit.txt"
+      ]
+    },
+    {
+      "demo": "library",
+      "start_host_from_log": "macos-arm64",
+      "finish_host_from_log": "macos-arm64",
+      "status": "COMPLETED",
+      "revision": 23,
+      "pause_revisions": [],
+      "review_revision": 20,
+      "changed_documents_on_last_open": 0,
+      "invalidated_objects_on_last_open": 0,
+      "prior_run_changed": false,
+      "receipt_count": 1,
+      "approved_draft_intent_receipt_output_sha256": "dd9ebbe66ba1f4c38e166e9645fd9f2b477eeac9a368236854a1de2f9f918db8",
+      "bytes": 498,
+      "cited_sources": [
+        "policy.md",
+        "return.txt"
+      ]
+    }
+  ]
+}

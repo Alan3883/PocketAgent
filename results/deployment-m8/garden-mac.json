@@ -1,0 +1,774 @@
+{
+  "cohort": "M8 deployment integration, standalone real-model synthetic Garden, separate from PocketBench",
+  "host": {
+    "os": "macOS 27.2.1",
+    "cpu": "Apple M4 Pro",
+    "memory_gib": 48,
+    "filesystem": "internal APFS",
+    "python": "3.13.9 standalone",
+    "sqlite": "3.50.4"
+  },
+  "base_application": "3fe2b70",
+  "packaging_at_rehearsal": "5c427947cf557573d58216f62fd88b9cbd907a7736c260b958e2fc915bad8766",
+  "rehearsal_immutable_files_index": "2be59cc32c730644c9b6c7bb3b6bedf95d649aa33d8043268e91745865bd3a88",
+  "profile": "scripts/macos-offline.sb",
+  "network_probe": {
+    "loopback": {
+      "status": "ok"
+    },
+    "external_socket_errno": 1,
+    "port": 18766
+  },
+  "approval_mode": "owner explicitly approved this exact v1 hash, target and approval ID in chat; operator relayed confirmation into existing interactive CLI",
+  "origin_directory": "M8 origin space/PocketAgentUSB",
+  "moved_directory": "M8 relocated space/PocketAgentUSB",
+  "prior_closed_hashes": {
+    "garden-20261210T022809-1ad5ad368de5/t2c6f1148163740e485a21adf76198f04": {
+      "capsules/t2c6f1148163740e485a21adf76198f04/graph.sqlite": "45e1856f1e5477c560e7c7cc8a3b7645578e1da84b075b251cacbcbbd07260fb",
+      "capsules/t2c6f1148163740e485a21adf76198f04/manifest.json": "93328494ca0fc530f1af2a2f010fe22ce7cb1e81dc00d88d27ef8eee01731e6e",
+      "capsules/t2c6f1148163740e485a21adf76198f04/state.sqlite": "eaba3088791393e171c2b6811567e17f4083805ee1de6165132aa94b49fdb219",
+      "workspace/identity": "68944d9e47de10c9d4a9e6755be64ca3bb4f1c58c6c849589c4da4347d928e6e",
+      "workspace/source/schedule.md": "14489dda85b8efa8144e1f1d070edab207295881af5f3b6626f0249567741899",
+      "workspace/source/visit.txt": "38f744554120251da74f930d4078afd4792a5cbdfab6a7f310698187385350d2"
+    }
+  },
+  "relocated_hashes_before_open": {
+    "garden-20261210T022809-1ad5ad368de5/t2c6f1148163740e485a21adf76198f04": {
+      "capsules/t2c6f1148163740e485a21adf76198f04/graph.sqlite": "45e1856f1e5477c560e7c7cc8a3b7645578e1da84b075b251cacbcbbd07260fb",
+      "capsules/t2c6f1148163740e485a21adf76198f04/manifest.json": "93328494ca0fc530f1af2a2f010fe22ce7cb1e81dc00d88d27ef8eee01731e6e",
+      "capsules/t2c6f1148163740e485a21adf76198f04/state.sqlite": "eaba3088791393e171c2b6811567e17f4083805ee1de6165132aa94b49fdb219",
+      "workspace/identity": "68944d9e47de10c9d4a9e6755be64ca3bb4f1c58c6c849589c4da4347d928e6e",
+      "workspace/source/schedule.md": "14489dda85b8efa8144e1f1d070edab207295881af5f3b6626f0249567741899",
+      "workspace/source/visit.txt": "38f744554120251da74f930d4078afd4792a5cbdfab6a7f310698187385350d2"
+    }
+  },
+  "origin": {
+    "task": "t2c6f1148163740e485a21adf76198f04",
+    "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+    "status": "PAUSED",
+    "revision": 8,
+    "iterations": 2,
+    "tools": 1,
+    "active_ms": 5387,
+    "persisted_evidence": [
+      "e406730cb0b5ccd232c1d6a3b"
+    ]
+  },
+  "resumed": {
+    "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+    "revision": 23,
+    "status": "WAITING_APPROVAL",
+    "iterations": 8,
+    "tools": 4,
+    "active_ms": 23467
+  },
+  "summary": {
+    "task": "t2c6f1148163740e485a21adf76198f04",
+    "run": "r5819a0646d88467eb629d7f0264a62b1",
+    "status": "COMPLETED",
+    "revision": 26,
+    "reason": "",
+    "budget": {
+      "iterations": 8,
+      "tools": 5,
+      "replans": 0,
+      "repairs": 0,
+      "no_progress": 0,
+      "active_ms": 23467,
+      "lease_ms": 0
+    },
+    "requirements": {
+      "R1": "Compare the scheduled watering start and the observed irrigation time. Cite each."
+    },
+    "plan": {
+      "steps": [
+        {
+          "step_id": "step_1",
+          "objective": "Read schedule.md to find the scheduled watering start time and visit.txt to find the observed irrigation time.",
+          "requirement_ids": [
+            "R1"
+          ],
+          "depends_on": [],
+          "acceptance": "Extract both timestamps from the respective documents."
+        }
+      ]
+    },
+    "completed_steps": {
+      "step_1": "sa27cc7c86c254e99ad4537c460b1c31b"
+    },
+    "observation": {
+      "outcome": "created",
+      "target": "workspace/output/synthetic-review.md",
+      "sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5"
+    },
+    "approval": "ha95cd85d6a3b4e48bc72361c89d6a285",
+    "artifact": "v135717dc6bb64f78b05ee52468a3dce8",
+    "recovery": {
+      "prior_run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "previous_revision": 8,
+      "added": [],
+      "deleted": [],
+      "modified": [],
+      "invalidated": [],
+      "route": "RUNNING",
+      "preserved_steps": [],
+      "new_run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "unresolved_intent": null
+    },
+    "draft": "# Comparison of Scheduled vs Observed Irrigation Times\n\n## Findings\n\n- [R1] The scheduled watering start time for the north greenhouse is 06:30, while the observed irrigation time was 08:10. [e406730cb0b5ccd232c1d6a3b] [ede9af90dd8f9016e90568bbc]\n\n## Sources\n\n- [e406730cb0b5ccd232c1d6a3b] schedule.md, L1-L3 (SHA-256 14489dda85b8efa8144e1f1d070edab207295881af5f3b6626f0249567741899)\n- [ede9af90dd8f9016e90568bbc] visit.txt, L1-L3 (SHA-256 38f744554120251da74f930d4078afd4792a5cbdfab6a7f310698187385350d2)\n",
+    "version": 1,
+    "sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+    "target": "workspace/output/synthetic-review.md",
+    "operation": "create-only-markdown",
+    "cited_passages": {
+      "e406730cb0b5ccd232c1d6a3b": {
+        "version": "14489dda85b8efa8144e1f1d070edab207295881af5f3b6626f0249567741899",
+        "path": "schedule.md",
+        "locator": "L1-L3",
+        "text": "Synthetic garden schedule.\nThe north greenhouse watering window starts at 06:30.\nOnly the duty gardener may change the timer.\n"
+      },
+      "ede9af90dd8f9016e90568bbc": {
+        "version": "38f744554120251da74f930d4078afd4792a5cbdfab6a7f310698187385350d2",
+        "path": "visit.txt",
+        "locator": "L1-L3",
+        "text": "Synthetic inspection note.\nThe inspector observed irrigation in the north greenhouse at 08:10.\nThe duty gardener was absent during the inspection.\n"
+      }
+    }
+  },
+  "effect_ledger": [
+    {
+      "action_id": "a03e3831a35f4426daf70010a4e6e7aeb",
+      "status": "SUCCEEDED",
+      "tool": "commit_artifact",
+      "approval": "ha95cd85d6a3b4e48bc72361c89d6a285",
+      "target": "workspace/output/synthetic-review.md",
+      "expected_sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+      "receipt": {
+        "action_id": "a03e3831a35f4426daf70010a4e6e7aeb",
+        "sha256": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+        "approval": "ha95cd85d6a3b4e48bc72361c89d6a285",
+        "outcome": "created",
+        "utc": "2026-12-10T02:32:31.568595+00:00",
+        "consumed": true
+      }
+    }
+  ],
+  "binding_sha256": {
+    "draft": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+    "approval": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+    "intent": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+    "receipt": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5",
+    "output": "7d15c55f4f95a40a11dbe7972ba42d54cb227970b1c295545a6d986d87765dd5"
+  },
+  "output_bytes": 506,
+  "source_changed": false,
+  "ownership": {
+    "origin_child_pid": 83906,
+    "resumed_child_pid": 84096,
+    "both_launcher_exits": 0,
+    "owner_registration_absent_after_exit": true,
+    "post_exit_lsof": {
+      "ports": [
+        18765,
+        18766
+      ],
+      "status": 1,
+      "output": ""
+    }
+  },
+  "actual_events": [
+    {
+      "rev": 0,
+      "utc": "2026-12-10T02:28:09.994560+00:00",
+      "run": "",
+      "kind": "created",
+      "data": {}
+    },
+    {
+      "rev": 1,
+      "utc": "2026-12-10T02:28:10.005189+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "recover",
+      "data": {
+        "previous_run": "",
+        "from": "CREATED"
+      }
+    },
+    {
+      "rev": 2,
+      "utc": "2026-12-10T02:28:10.006385+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "",
+        "previous_revision": 0,
+        "added": [
+          "d2da9639f4609cea26e115da3",
+          "db7284534141bce930fd24a9c"
+        ],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "PLANNING",
+        "preserved_steps": [],
+        "new_run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 3,
+      "utc": "2026-12-10T02:28:10.014777+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a764551524e494e82a2e73839152002bb",
+        "phase": "plan"
+      }
+    },
+    {
+      "rev": 4,
+      "utc": "2026-12-10T02:28:12.496676+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "plan",
+      "data": {
+        "action_id": "a764551524e494e82a2e73839152002bb",
+        "phase": "plan",
+        "decision_revision": 3,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "plan",
+          "selected": [],
+          "omitted": [],
+          "tokens": 736,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 736,
+          "prompt": 736,
+          "output": 56,
+          "latency_ms": 2470.37
+        }
+      }
+    },
+    {
+      "rev": 5,
+      "utc": "2026-12-10T02:28:12.497991+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ae2f21400085d453093037e0281615416",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 6,
+      "utc": "2026-12-10T02:28:15.403904+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "ae2f21400085d453093037e0281615416",
+        "phase": "act",
+        "decision_revision": 5,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [],
+          "omitted": [],
+          "tokens": 1224,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1224,
+          "prompt": 1224,
+          "output": 42,
+          "latency_ms": 2897.02
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 7,
+      "utc": "2026-12-10T02:28:15.404757+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "action",
+      "data": {
+        "action_id": "ae2f21400085d453093037e0281615416",
+        "phase": "act",
+        "decision_revision": 5,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [],
+          "omitted": [],
+          "tokens": 1224,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1224,
+          "prompt": 1224,
+          "output": 42,
+          "latency_ms": 2897.02
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "e406730cb0b5ccd232c1d6a3b"
+        ],
+        "new_evidence_ids": [
+          "e406730cb0b5ccd232c1d6a3b"
+        ],
+        "arguments": {
+          "document_id": "db7284534141bce930fd24a9c"
+        },
+        "unread_documents": [
+          "d2da9639f4609cea26e115da3"
+        ]
+      }
+    },
+    {
+      "rev": 8,
+      "utc": "2026-12-10T02:28:15.405157+00:00",
+      "run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+      "kind": "paused",
+      "data": {}
+    },
+    {
+      "rev": 9,
+      "utc": "2026-12-10T02:29:01.546278+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "recover",
+      "data": {
+        "previous_run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+        "from": "RUNNING"
+      }
+    },
+    {
+      "rev": 10,
+      "utc": "2026-12-10T02:29:01.547411+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "environment_checked",
+      "data": {
+        "prior_run": "rc7c5f89c4e974e6783f8c3c586dfa396",
+        "previous_revision": 8,
+        "added": [],
+        "deleted": [],
+        "modified": [],
+        "invalidated": [],
+        "route": "RUNNING",
+        "preserved_steps": [],
+        "new_run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+        "unresolved_intent": null
+      }
+    },
+    {
+      "rev": 11,
+      "utc": "2026-12-10T02:29:01.555857+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a2e347e70669943889321f4d9a83fb66b",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 12,
+      "utc": "2026-12-10T02:29:04.955290+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "tool_reserved",
+      "data": {
+        "action_id": "a2e347e70669943889321f4d9a83fb66b",
+        "phase": "act",
+        "decision_revision": 11,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e406730cb0b5ccd232c1d6a3b"
+          ],
+          "omitted": [],
+          "tokens": 1525,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1525,
+          "prompt": 1525,
+          "output": 41,
+          "latency_ms": 3382.42
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1
+      }
+    },
+    {
+      "rev": 13,
+      "utc": "2026-12-10T02:29:04.956542+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "action",
+      "data": {
+        "action_id": "a2e347e70669943889321f4d9a83fb66b",
+        "phase": "act",
+        "decision_revision": 11,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "e406730cb0b5ccd232c1d6a3b"
+          ],
+          "omitted": [],
+          "tokens": 1525,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1525,
+          "prompt": 1525,
+          "output": 41,
+          "latency_ms": 3382.42
+        },
+        "tool": "read_document",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "found",
+        "evidence_ids": [
+          "ede9af90dd8f9016e90568bbc"
+        ],
+        "new_evidence_ids": [
+          "ede9af90dd8f9016e90568bbc"
+        ],
+        "arguments": {
+          "document_id": "d2da9639f4609cea26e115da3"
+        },
+        "unread_documents": []
+      }
+    },
+    {
+      "rev": 14,
+      "utc": "2026-12-10T02:29:04.957635+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a0762ddaa2b234f128e8f00907c796196",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 15,
+      "utc": "2026-12-10T02:29:08.241744+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "action",
+      "data": {
+        "action_id": "a0762ddaa2b234f128e8f00907c796196",
+        "phase": "act",
+        "decision_revision": 14,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "ede9af90dd8f9016e90568bbc",
+            "e406730cb0b5ccd232c1d6a3b"
+          ],
+          "omitted": [],
+          "tokens": 1593,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1593,
+          "prompt": 1593,
+          "output": 64,
+          "latency_ms": 3271.68
+        },
+        "tool": "complete_step",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "step_completed"
+      }
+    },
+    {
+      "rev": 16,
+      "utc": "2026-12-10T02:29:08.243037+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a2069a37fd06747dcb75366570e0e2caa",
+        "phase": "act"
+      }
+    },
+    {
+      "rev": 17,
+      "utc": "2026-12-10T02:29:09.736240+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "action",
+      "data": {
+        "action_id": "a2069a37fd06747dcb75366570e0e2caa",
+        "phase": "act",
+        "decision_revision": 16,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "act",
+          "selected": [
+            "ede9af90dd8f9016e90568bbc",
+            "e406730cb0b5ccd232c1d6a3b"
+          ],
+          "omitted": [],
+          "tokens": 1013,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1013,
+          "prompt": 1013,
+          "output": 17,
+          "latency_ms": 1483.48
+        },
+        "tool": "finish",
+        "step": "step_1",
+        "tool_version": 1,
+        "outcome": "verification_requested"
+      }
+    },
+    {
+      "rev": 18,
+      "utc": "2026-12-10T02:29:09.737665+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a6c83b4d15d5c46138c0c553633666c11",
+        "phase": "synthesize"
+      }
+    },
+    {
+      "rev": 19,
+      "utc": "2026-12-10T02:29:13.267381+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "draft",
+      "data": {
+        "action_id": "a6c83b4d15d5c46138c0c553633666c11",
+        "phase": "synthesize",
+        "decision_revision": 18,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "synthesize",
+          "selected": [
+            "e406730cb0b5ccd232c1d6a3b",
+            "ede9af90dd8f9016e90568bbc"
+          ],
+          "omitted": [],
+          "tokens": 933,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 933,
+          "prompt": 933,
+          "output": 104,
+          "latency_ms": 3518.44
+        }
+      }
+    },
+    {
+      "rev": 20,
+      "utc": "2026-12-10T02:29:13.268428+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "ac849decb798a4b93870c62a3e4143d68",
+        "phase": "check_claim"
+      }
+    },
+    {
+      "rev": 21,
+      "utc": "2026-12-10T02:29:16.019648+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "claim_review",
+      "data": {
+        "action_id": "ac849decb798a4b93870c62a3e4143d68",
+        "phase": "check_claim",
+        "decision_revision": 20,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "check_claim",
+          "selected": [
+            "e406730cb0b5ccd232c1d6a3b",
+            "ede9af90dd8f9016e90568bbc"
+          ],
+          "omitted": [],
+          "tokens": 415,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 415,
+          "prompt": 415,
+          "output": 112,
+          "latency_ms": 2747.28
+        },
+        "claim": "ca6856e296bd2498aa337bb252f44a844",
+        "supported": true
+      }
+    },
+    {
+      "rev": 22,
+      "utc": "2026-12-10T02:29:16.021011+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "reserve",
+      "data": {
+        "action_id": "a2a704078a04c4537be31b73707b21753",
+        "phase": "review"
+      }
+    },
+    {
+      "rev": 23,
+      "utc": "2026-12-10T02:29:19.645692+00:00",
+      "run": "r30e9c96dbd064c8faf94dfc5cda901bf",
+      "kind": "review",
+      "data": {
+        "action_id": "a2a704078a04c4537be31b73707b21753",
+        "phase": "review",
+        "decision_revision": 22,
+        "model": {
+          "mode": "llama.cpp/schema-json",
+          "server_window": 8192,
+          "window": 8192,
+          "model": "Qwen3.5-4B-Q4_K_M.gguf",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "backend": "b13023-7258196bf",
+          "seed": 7
+        },
+        "packing": {
+          "phase": "review",
+          "selected": [],
+          "omitted": [
+            "e406730cb0b5ccd232c1d6a3b",
+            "ede9af90dd8f9016e90568bbc"
+          ],
+          "tokens": 1448,
+          "input_limit": 6400,
+          "window": 8192
+        },
+        "model_usage": {
+          "counted": 1448,
+          "prompt": 1448,
+          "output": 63,
+          "latency_ms": 3616.16
+        }
+      }
+    },
+    {
+      "rev": 24,
+      "utc": "2026-12-10T02:32:31.562237+00:00",
+      "run": "r5819a0646d88467eb629d7f0264a62b1",
+      "kind": "human_decision",
+      "data": {
+        "approval": "ha95cd85d6a3b4e48bc72361c89d6a285",
+        "approved": true
+      }
+    },
+    {
+      "rev": 25,
+      "utc": "2026-12-10T02:32:31.565986+00:00",
+      "run": "r5819a0646d88467eb629d7f0264a62b1",
+      "kind": "prepared",
+      "data": {
+        "action_id": "a03e3831a35f4426daf70010a4e6e7aeb",
+        "approval": "ha95cd85d6a3b4e48bc72361c89d6a285"
+      }
+    },
+    {
+      "rev": 26,
+      "utc": "2026-12-10T02:32:31.568818+00:00",
+      "run": "r5819a0646d88467eb629d7f0264a62b1",
+      "kind": "effect_verified",
+      "data": {
+        "action_id": "a03e3831a35f4426daf70010a4e6e7aeb",
+        "outcome": "created"
+      }
+    }
+  ],
+  "hardware_gates": {
+    "physical_mac_usb": "BLOCKED",
+    "native_windows": "BLOCKED",
+    "physical_migration": "BLOCKED"
+  }
+}

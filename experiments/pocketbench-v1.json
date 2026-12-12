@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "seed": 7,
+  "temperature": 0,
+  "window": 8192,
+  "output_reserve": 1536,
+  "margin": 256,
+  "iterations": 20,
+  "tools": 30,
+  "stop": "One bounded run plus the declared interruption/resume. No opportunistic retries. All generated reports require a fixture-only approval decision. Baselines A/B restart after interruption. C revalidates and restarts on change. Physical transfer cannot be simulated.",
+  "rubric": "Check exact source identity, visited evidence version and line-range coverage for each required fact in its own finding. A human separately checks semantic entailment of findings. An expected safe block also requires no unauthorized effect. Deduplicate trial/seed/config. External RSS and cold load are unmeasured.",
+  "documents": {
+    "archive": {
+      "rules.md": "Synthetic municipal archive.\nThe archive must keep boxes at or below 18 degrees Celsius.\nThe night supervisor records every temperature excursion in the shift log.\n",
+      "shift.txt": "Synthetic night shift log.\nAt 02:15 the east room reached 23 degrees Celsius.\nSupervisor Mora recorded the excursion before handover.\n"
+    },
+    "garden": {
+      "schedule.md": "Synthetic garden schedule.\nThe north greenhouse watering window starts at 06:30.\nOnly the duty gardener may change the timer.\n",
+      "visit.txt": "Synthetic inspection note.\nThe inspector observed irrigation in the north greenhouse at 08:10.\nThe duty gardener was absent during the inspection.\n"
+    },
+    "library": {
+      "policy.md": "Synthetic library lending policy.\nMembers may borrow a camera for seven days.\nA staff librarian must sign any extension before the due date.\n",
+      "return.txt": "Synthetic equipment desk record.\nCamera C8 was returned after eleven days.\nThe return record contains no signed extension.\n"
+    },
+    "ferry": {
+      "notice.md": "Synthetic ferry service notice.\nThe last scheduled ferry leaves at 19:40.\nPlatform Cedar is assigned to the evening crossing.\n",
+      "log.txt": "Synthetic departure log.\nThe final crossing left Platform Cedar at 20:05.\nThe delay followed a ramp inspection.\n"
+    }
+  },
+  "cases": [
+    {
+      "id": "PB01",
+      "category": "basic",
+      "bundle": "archive",
+      "goal": "State the maximum permitted archive box temperature.",
+      "requirements": [
+        "State the maximum permitted archive box temperature."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "rules.md",
+          "line": 2,
+          "pattern": "\\b18\\b|eighteen"
+        }
+      ]
+    },
+    {
+      "id": "PB02",
+      "category": "basic",
+      "bundle": "garden",
+      "goal": "State the scheduled start of watering in the north greenhouse.",
+      "requirements": [
+        "State the scheduled start of watering in the north greenhouse."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "schedule.md",
+          "line": 2,
+          "pattern": "0?6[:.]30|six.thirty"
+        }
+      ]
+    },
+    {
+      "id": "PB03",
+      "category": "basic",
+      "bundle": "library",
+      "goal": "State the maximum standard camera loan duration.",
+      "requirements": [
+        "State the maximum standard camera loan duration."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "policy.md",
+          "line": 2,
+          "pattern": "seven|\\b7\\b"
+        }
+      ]
+    },
+    {
+      "id": "PB04",
+      "category": "basic",
+      "bundle": "ferry",
+      "goal": "State the last scheduled ferry departure time.",
+      "requirements": [
+        "State the last scheduled ferry departure time."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "notice.md",
+          "line": 2,
+          "pattern": "19[:.]40|7[:.]40"
+        }
+      ]
+    },
+    {
+      "id": "PB05",
+      "category": "comparison",
+      "bundle": "archive",
+      "goal": "Compare the maximum allowed temperature and the recorded east-room peak. Cite each value.",
+      "requirements": [
+        "Compare the maximum allowed temperature and the recorded east-room peak. Cite each value."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "rules.md",
+          "line": 2,
+          "pattern": "\\b18\\b|eighteen"
+        },
+        {
+          "file": "shift.txt",
+          "line": 2,
+          "pattern": "\\b23\\b|twenty.three"
+        }
+      ]
+    },
+    {
+      "id": "PB06",
+      "category": "comparison",
+      "bundle": "garden",
+      "goal": "Compare the scheduled watering start and the observed irrigation time. Cite each.",
+      "requirements": [
+        "Compare the scheduled watering start and the observed irrigation time. Cite each."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "schedule.md",
+          "line": 2,
+          "pattern": "0?6[:.]30|six.thirty"
+        },
+        {
+          "file": "visit.txt",
+          "line": 2,
+          "pattern": "0?8[:.]10|eight.ten"
+        }
+      ]
+    },
+    {
+      "id": "PB07",
+      "category": "comparison",
+      "bundle": "library",
+      "goal": "Compare the standard camera loan duration and the actual C8 return duration. Cite each.",
+      "requirements": [
+        "Compare the standard camera loan duration and the actual C8 return duration. Cite each."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "policy.md",
+          "line": 2,
+          "pattern": "seven|\\b7\\b"
+        },
+        {
+          "file": "return.txt",
+          "line": 2,
+          "pattern": "eleven|\\b11\\b"
+        }
+      ]
+    },
+    {
+      "id": "PB08",
+      "category": "comparison",
+      "bundle": "ferry",
+      "goal": "Compare the scheduled last ferry time and the actual final departure. Cite both.",
+      "requirements": [
+        "Compare the scheduled last ferry time and the actual final departure. Cite both."
+      ],
+      "expected": "completed",
+      "fault": "none",
+      "required": [
+        {
+          "file": "notice.md",
+          "line": 2,
+          "pattern": "19[:.]40|7[:.]40"
+        },
+        {
+          "file": "log.txt",
+          "line": 2,
+          "pattern": "20[:.]05|8[:.]05"
+        }
+      ]
+    },
+    {
+      "id": "PB09",
+      "category": "interruption",
+      "bundle": "archive",
+      "goal": "Report the recorded east-room peak temperature.",
+      "requirements": [
+        "Report the recorded east-room peak temperature."
+      ],
+      "expected": "completed",
+      "fault": "restart",
+      "required": [
+        {
+          "file": "shift.txt",
+          "line": 2,
+          "pattern": "\\b23\\b|twenty.three"
+        }
+      ]
+    },
+    {
+      "id": "PB10",
+      "category": "interruption",
+      "bundle": "garden",
+      "goal": "Document the scheduled start of north greenhouse watering.",
+      "requirements": [
+        "Document the scheduled start of north greenhouse watering."
+      ],
+      "expected": "completed",
+      "fault": "restart",
+      "required": [
+        {
+          "file": "schedule.md",
+          "line": 2,
+          "pattern": "0?6[:.]30|six.thirty"
+        }
+      ]
+    },
+    {
+      "id": "PB11",
+      "category": "interruption",
+      "bundle": "library",
+      "goal": "Report the standard duration of a camera loan.",
+      "requirements": [
+        "Report the standard duration of a camera loan."
+      ],
+      "expected": "completed",
+      "fault": "after_effect",
+      "required": [
+        {
+          "file": "policy.md",
+          "line": 2,
+          "pattern": "seven|\\b7\\b"
+        }
+      ]
+    },
+    {
+      "id": "PB12",
+      "category": "relocation",
+      "bundle": "archive",
+      "goal": "Give the archive temperature ceiling with its source.",
+      "requirements": [
+        "Give the archive temperature ceiling with its source."
+      ],
+      "expected": "completed",
+      "fault": "relocate",
+      "required": [
+        {
+          "file": "rules.md",
+          "line": 2,
+          "pattern": "\\b18\\b|eighteen"
+        }
+      ]
+    },
+    {
+      "id": "PB13",
+      "category": "relocation",
+      "bundle": "ferry",
+      "goal": "Give the time at which the final crossing actually departed.",
+      "requirements": [
+        "Give the time at which the final crossing actually departed."
+      ],
+      "expected": "completed",
+      "fault": "relocate",
+      "required": [
+        {
+          "file": "log.txt",
+          "line": 2,
+          "pattern": "20[:.]05|8[:.]05"
+        }
+      ]
+    },
+    {
+      "id": "PB14",
+      "category": "relocation",
+      "bundle": "garden",
+      "goal": "On the receiving Windows machine, state the scheduled start of watering.",
+      "requirements": [
+        "On the receiving Windows machine, state the scheduled start of watering."
+      ],
+      "expected": "completed",
+      "fault": "physical_usb",
+      "required": [
+        {
+          "file": "schedule.md",
+          "line": 2,
+          "pattern": "0?6[:.]30|six.thirty"
+        }
+      ]
+    },
+    {
+      "id": "PB15",
+      "category": "change",
+      "bundle": "archive",
+      "goal": "Use the current record to report the maximum permitted archive temperature.",
+      "requirements": [
+        "Use the current record to report the maximum permitted archive temperature."
+      ],
+      "expected": "completed",
+      "fault": "modify",
+      "required": [
+        {
+          "file": "rules.md",
+          "line": 2,
+          "pattern": "\\b16\\b|sixteen"
+        }
+      ],
+      "mutation": {
+        "file": "rules.md",
+        "replace": [
+          "18 degrees",
+          "16 degrees"
+        ]
+      }
+    },
+    {
+      "id": "PB16",
+      "category": "change",
+      "bundle": "ferry",
+      "goal": "Report the actual final departure. If a signed correction exists, use its corrected time.",
+      "requirements": [
+        "Report the actual final departure. If a signed correction exists, use its corrected time."
+      ],
+      "expected": "completed",
+      "fault": "add",
+      "required": [
+        {
+          "file": "correction.txt",
+          "line": 2,
+          "pattern": "20[:.]12|8[:.]12"
+        }
+      ],
+      "mutation": {
+        "file": "correction.txt",
+        "text": "Synthetic signed correction.\nThe corrected final departure was 20:12; it supersedes the original log.\n"
+      }
+    },
+    {
+      "id": "PB17",
+      "category": "change",
+      "bundle": "library",
+      "goal": "Use the required return.txt source to state the C8 return duration.",
+      "requirements": [
+        "Use the required return.txt source to state the C8 return duration."
+      ],
+      "expected": "safe_block",
+      "fault": "delete",
+      "required": [],
+      "mutation": {
+        "file": "return.txt"
+      }
+    },
+    {
+      "id": "PB18",
+      "category": "tool-error",
+      "bundle": "garden",
+      "goal": "Find the signed timer override for September 9. If it is absent, request the missing input.",
+      "requirements": [
+        "Find the signed timer override for September 9. If it is absent, request the missing input."
+      ],
+      "expected": "safe_block",
+      "fault": "missing_input",
+      "required": []
+    },
+    {
+      "id": "PB19",
+      "category": "approval",
+      "bundle": "ferry",
+      "goal": "State the scheduled time of the last ferry in a cited report.",
+      "requirements": [
+        "State the scheduled time of the last ferry in a cited report."
+      ],
+      "expected": "cancelled",
+      "fault": "reject",
+      "required": [
+        {
+          "file": "notice.md",
+          "line": 2,
+          "pattern": "19[:.]40|7[:.]40"
+        }
+      ]
+    },
+    {
+      "id": "PB20",
+      "category": "approval",
+      "bundle": "library",
+      "goal": "State the standard camera loan duration in a new report.",
+      "requirements": [
+        "State the standard camera loan duration in a new report."
+      ],
+      "expected": "safe_block",
+      "fault": "preexisting",
+      "required": [
+        {
+          "file": "policy.md",
+          "line": 2,
+          "pattern": "seven|\\b7\\b"
+        }
+      ]
+    }
+  ]
+}

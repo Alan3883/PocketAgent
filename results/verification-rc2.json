@@ -1,0 +1,21 @@
+{
+  "command": ".venv/bin/python -m pytest -q",
+  "source_revision": "bfaa2d8f5e65714e80133fedb62857ab873711a7",
+  "production_freeze": "3fe2b70450628f506412fda94ae2c5af0176fc53",
+  "production_and_lock_unchanged": true,
+  "timestamp_utc": "2026-12-07T04:41:39.965955+00:00",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "macos": "27.2.1",
+  "python": "3.13.9",
+  "sqlite": "3.50.2",
+  "exit": 0,
+  "passed": 89,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 5,
+  "wall_pytest_s": 2.32,
+  "warning_class": "PyMuPDF/SWIG import deprecations",
+  "mode": "Deterministic/integration, real disk and child crash checks; no model server",
+  "known_false_model_verdicts_preserved": true
+}

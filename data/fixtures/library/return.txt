@@ -1,0 +1,3 @@
+Synthetic equipment desk record.
+Camera C8 was returned after eleven days.
+The return record contains no signed extension.

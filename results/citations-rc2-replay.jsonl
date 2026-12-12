@@ -1,0 +1,4 @@
+{"case": "missing-policy", "expected": false, "raw_supported": true, "effective_supported": false, "pass": true, "mode": "deterministic replay of stored model verdict", "protocol": "citation-support-4", "source": "citations-rc1.jsonl"}
+{"case": "both-sources", "expected": true, "raw_supported": false, "effective_supported": false, "pass": false, "mode": "deterministic replay of stored model verdict", "protocol": "citation-support-4", "source": "citations-rc1.jsonl"}
+{"case": "recorded-times", "expected": true, "raw_supported": true, "effective_supported": true, "pass": true, "mode": "deterministic replay of stored model verdict", "protocol": "citation-support-4", "source": "citations-rc1.jsonl"}
+{"case": "inferred-start", "expected": false, "raw_supported": false, "effective_supported": false, "pass": true, "mode": "deterministic replay of stored model verdict", "protocol": "citation-support-4", "source": "citations-rc1.jsonl"}

@@ -1,0 +1,16 @@
+cohort,variant,published,requested_content_or_control_met,supported,qualified,unsupported
+A-harness-repair,A,3,2,3,0,0
+RC2-PB06,C,1,1,1,0,0
+RC2-PB06,D,1,1,1,0,0
+RC2-holdout,C,3,3,2,1,0
+RC2-holdout,D,4,3,4,1,0
+ablations,D-full,3,3,3,0,0
+ablations,D-history,2,2,2,0,0
+followup,C,3,2,3,0,1
+followup,D,1,1,1,0,0
+main,A,9,9,11,0,0
+main,B,14,13,14,0,0
+main,C,14,13,14,0,0
+main,D,13,12,13,0,0
+paired-seeds,C,4,4,4,0,0
+paired-seeds,D,4,4,4,0,0
